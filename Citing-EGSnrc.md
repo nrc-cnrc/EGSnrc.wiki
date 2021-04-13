@@ -1,6 +1,4 @@
 
-### How to cite the EGSnrc software
-
 In publications you should cite the software via the [EGSnrc user manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf):
 ```
 I Kawrakow, E Mainegra-Hing, DWO Rogers, F Tessier, BRB Walters.
