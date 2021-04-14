@@ -1,23 +1,56 @@
 ## Releases
 
-- [Since last release](#since-last-release)
+<!-- - [Since last release](#since-last-release) -->
+- [EGSnrc 2021](#egsnrc-2021)
 - [EGSnrc 2020](#egsnrc-2020)
 - [EGSnrc 2019](#egsnrc-2019)
 - [EGSnrc 2018](#egsnrc-2018)
 - [EGSnrc 2017](#egsnrc-2017)
 - [EGSnrc 2016](#egsnrc-2016)
 
+<!-- ## Since the lastest release
 
-## Since the lastest release
+Listed below are the most notable changes introduced in the development branch since the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the `develop` branch [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) or use the terminal command `git log develop`. You may also review the current list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). -->
 
-Listed below are the most notable changes introduced in the development branch since the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the `develop` branch [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) or use the terminal command `git log develop`. You may also review the current list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+## EGSnrc 2021
 
+Listed below are the most notable changes introduced in [EGSnrc 2021](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2021), released on 15 April 2021. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2021) or use the terminal command `git log v2021`. You may also review the full list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2021-04-15) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2021-04-15).
+
+| EGSnrc core
+|:------------------------------------------------------------
+| [#628](https://github.com/nrc-cnrc/EGSnrc/pull/628) Add a new set of egs-parallel scripts to launch jobs on a scheduler or a multi-core computer
+| [#588](https://github.com/nrc-cnrc/EGSnrc/pull/588) Add a uniform run control object to launch parallel jobs without a lock file
+| [#499](https://github.com/nrc-cnrc/EGSnrc/pull/499) Reduce lock file race condition with random delay between parallel jobs
+
+| egs++
+|:------------------------------------------------------------
+| [#683](https://github.com/nrc-cnrc/EGSnrc/pull/683) Add a lattice geometry to effectively tile a region with a sub-geometry.
+| [#645](https://github.com/nrc-cnrc/EGSnrc/pull/645) Fix the dose normalization in egs++ 3ddose output
+| [#622](https://github.com/nrc-cnrc/EGSnrc/pull/622) Add splitting variable in egs_chamber to avoid overloading `latch` for splitting
+| [#610](https://github.com/nrc-cnrc/EGSnrc/pull/610) Fix egs_kerma (forced-detection bug) and expand its capabilities
+| [#600](https://github.com/nrc-cnrc/EGSnrc/pull/600) Expand environment variables in egs++ strings
+| [#592](https://github.com/nrc-cnrc/EGSnrc/pull/592) Add an egs_circle_perpendicular shape to help model moving collimated sources
+| [#583](https://github.com/nrc-cnrc/EGSnrc/pull/583) Preload include files in egs++ inputs to fix references to included geometries
+| [#492](https://github.com/nrc-cnrc/EGSnrc/pull/492) Add the egs_phd application to compute pulse height distribution
+
+| BEAMnrc and DOSXYZnrc
+|:------------------------------------------------------------
+| [#662](https://github.com/nrc-cnrc/EGSnrc/pull/662) Fix DOSXYZnrc phase space output with photon splitting
+| [#633](https://github.com/nrc-cnrc/EGSnrc/pull/633) Allow up to 95 egsphant media in ctcreate and DOSXYZnrc, using ascii characters
+| [#621](https://github.com/nrc-cnrc/EGSnrc/pull/621) Add sub-threshold fluorescence to DOSRZnrc kerma
+| [#587](https://github.com/nrc-cnrc/EGSnrc/pull/587) Relax leaf cross section dimensions restrictions
+| [#586](https://github.com/nrc-cnrc/EGSnrc/pull/586) Fix CHAMBER component module dose zone numbering
+
+| Mortran applications
+|:------------------------------------------------------------
+| [#620](https://github.com/nrc-cnrc/EGSnrc/pull/620) Fix bug in D/Dmax output of SPRRZnrc
+| [#598](https://github.com/nrc-cnrc/EGSnrc/pull/598) Upgrade the g application and provide documentation for it
 
 ## EGSnrc 2020
 
 Listed below are the most notable changes introduced in [EGSnrc 2020](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2020), released on 31 January 2020. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2020) or use the terminal command `git log v2020`. You may also review the list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2020-01-31) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2020-01-31).
 
-| EGSnrc Core
+| EGSnrc core
 |:------------------------------------------------------------
 | [#547](https://github.com/nrc-cnrc/EGSnrc/pull/547) Increase array size defaults, decrease EPSEMFP and EPSGMFP to 1e-8 cm
 | [#503](https://github.com/nrc-cnrc/EGSnrc/pull/503) Fix erroneous medium definitions due to white space
@@ -32,7 +65,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 | [#525](https://github.com/nrc-cnrc/EGSnrc/pull/525) Guard against floating-point errors in identity matrix test
 | [#532](https://github.com/nrc-cnrc/EGSnrc/pull/532), [#559](https://github.com/nrc-cnrc/EGSnrc/pull/559) Fix Windows PowerShell issue with .exe extension
 
-| BEAMnrc & DOSXYZnrc
+| BEAMnrc and DOSXYZnrc
 |:------------------------------------------------------------
 | [#520](https://github.com/nrc-cnrc/EGSnrc/pull/520) Fix check on WRAILBOT for TARGET leaves
 | [#514](https://github.com/nrc-cnrc/EGSnrc/pull/514) Allow odd number of TARGET/ISOCENTER leaves in SYNCHDMLC
@@ -48,7 +81,6 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 |:------------------------------------------------------------
 | [#570](https://github.com/nrc-cnrc/EGSnrc/pull/570) Add Slurm support in parallel job submission script
 
-
 ## EGSnrc 2019a
 
 Below is the change introduced in [EGSnrc 2019a](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019a), released on 8 May 2019. This release reverts a bug introduced in EGSnrc 2019, which may cause spurious geometry errors inside egs++ conestack geometries. For detailed information, see the corresponding pull request.
@@ -57,12 +89,11 @@ Below is the change introduced in [EGSnrc 2019a](https://github.com/nrc-cnrc/EGS
 |:------------------------------------------------------------
 | [#534](https://github.com/nrc-cnrc/EGSnrc/pull/534) Revert "Avoid infinite loop in conestack geometry"
 
-
 ## EGSnrc 2019
 
 Listed below are the most notable changes introduced in [EGSnrc 2019](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019), released on 11 April 2019. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2019) or use the terminal command `git log v2019`. You may also review the list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2019-04-11) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2019-04-11).
 
-| EGSnrc Core
+| EGSnrc core
 |:------------------------------------------------------------
 | [#415](https://github.com/nrc-cnrc/EGSnrc/pull/415), [#426](https://github.com/nrc-cnrc/EGSnrc/pull/426) Limit vacuum step size in magnetic field
 | [#211](https://github.com/nrc-cnrc/EGSnrc/pull/211) Enhanced EM-field transport (disabled by default)
@@ -83,7 +114,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2019](https://gi
 | [#481](https://github.com/nrc-cnrc/EGSnrc/pull/481) Add the egs_app template application
 | [#462](https://github.com/nrc-cnrc/EGSnrc/pull/462) Fix a number of geometry errors
 
-| BEAMnrc & DOSXYZnrc
+| BEAMnrc and DOSXYZnrc
 |:------------------------------------------------------------
 | [#455](https://github.com/nrc-cnrc/EGSnrc/pull/455), [#484](https://github.com/nrc-cnrc/EGSnrc/pull/484), [#519](https://github.com/nrc-cnrc/EGSnrc/pull/519) Numerous SYNCHDMLC and DYNVMLC improvements
 
@@ -94,7 +125,6 @@ Listed below are the most notable changes introduced in [EGSnrc 2019](https://gi
 | [#428](https://github.com/nrc-cnrc/EGSnrc/pull/428) Add a getting-started manual
 | [#432](https://github.com/nrc-cnrc/EGSnrc/pull/432) Change -ffast-math to -mtune=native
 | [#508](https://github.com/nrc-cnrc/EGSnrc/pull/508) Fix parallel runs on Windows
-
 
 ## EGSnrc 2018
 
@@ -112,7 +142,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2018](https://gi
 | Resolve infinite values when running EDKnrc with a spectrum source <br/> [e763851](https://github.com/nrc-cnrc/EGSnrc/commit/e763851)
 | Implement a new egs++ source to model radionuclides directly from ENSDF data files <br/> [9c3cacf](https://github.com/nrc-cnrc/EGSnrc/commit/9c3cacf)
 | Fix arrays and latch in egs++ iaea_phsp_source <br /> [bab2e86](https://github.com/nrc-cnrc/EGSnrc/commit/bab2e86)
-| Add "renormalized" photoelectric cross sections and ICRU90 recommended values for key data **(Changes default transport parameters)** <br /> [fca7801](https://github.com/nrc-cnrc/EGSnrc/commit/fca7801) <br /> 
+| Add "renormalized" photoelectric cross sections and ICRU90 recommended values for key data **(Changes default transport parameters)** <br /> [fca7801](https://github.com/nrc-cnrc/EGSnrc/commit/fca7801) <br />
 | Fix rest mass and energy in DOSXYZnrc source 20 <br /> [ca35d90](https://github.com/nrc-cnrc/EGSnrc/commit/ca35d90)
 | Fix angular sampling in egs++ isotropic sources <br /> [ef7b54c](https://github.com/nrc-cnrc/EGSnrc/commit/ef7b54c)
 | Fix density for RW-1 material <br /> [494daf9](https://github.com/nrc-cnrc/EGSnrc/commit/494daf9)
@@ -144,16 +174,15 @@ Listed below are the most notable changes introduced in [EGSnrc 2017](https://gi
 | Fix bugs in EGSnrc graphical user interfaces <br/>  [1824675](https://github.com/nrc-cnrc/EGSnrc/commit/1824675), [c2cb50e](https://github.com/nrc-cnrc/EGSnrc/commit/c2cb50e), [47e2057](https://github.com/nrc-cnrc/EGSnrc/commit/47e2057), [edad0d7](https://github.com/nrc-cnrc/EGSnrc/commit/edad0d7)
 | Fix and improve pegs4 and pegsless input <br/>  [1d0f21a](https://github.com/nrc-cnrc/EGSnrc/commit/1d0f21a), [4ba117b](https://github.com/nrc-cnrc/EGSnrc/commit/4ba117b), [94f66d6](https://github.com/nrc-cnrc/EGSnrc/commit/94f66d6), [b9d473e](https://github.com/nrc-cnrc/EGSnrc/commit/b9d473e), [20ff345](https://github.com/nrc-cnrc/EGSnrc/commit/20ff345)
 
-
 ## EGSnrc 2016
 
 Listed below are the most notable changes introduced in [EGSnrc 2016](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2016), released on 21 January 2016. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2016) or use the terminal command `git log v2016`. You may also review the list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2016-01-21) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2016-01-21).
 
 *The commit history of this release only goes back to June 2015, when EGSnrc was ported to the git revision control system.*
 
-| Change                   | More information                  
+| Change                   | More information
 |:-------------------------|:-----------------------------------
-| Licence EGSnrc under AGPL 3.0 | [AGPL licence](https://github.com/nrc-cnrc/EGSnrc/blob/master/LICENCE.md) 
+| Licence EGSnrc under AGPL 3.0 | [AGPL licence](https://github.com/nrc-cnrc/EGSnrc/blob/master/LICENCE.md)
 | Port to `git` revision control system, and github | http://nrc-cnrc.github.io/EGSnrc/
 | Integrate BEAMnrc into EGSnrc | no separate BEAMnrc installer
 | Add *pegsless* mode to define materials by input | Chapter 7 in the [EGSnrc manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf)
