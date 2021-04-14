@@ -6,7 +6,7 @@ Please cite the EGSnrc software using its Digital Object Identifier (doi):
 ```
 I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
-doi:10.4224/40001303 (2020)
+doi:10.4224/40001303 (2020).
 ```
 
 The first two authors are I Kawrakow and DWO Rogers, and that the remaining
@@ -18,14 +18,15 @@ doi, in case the code repository is moved to another location in the future.
 
 ## Citing a specific version
 
-If the citation pertains to simulation results obtained with the EGSnrc
-software, indicate the specific version used, noting the commit hash or yearly
+See [[Versioning]] to understand how the EGSnrc software is versioned. If the
+citation pertains to simulation results obtained with the EGSnrc software,
+indicate the specific version used, noting either the commit hash or yearly
 release tag, for example:
 
 ```
 I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
-doi:10.4224/40001303 [commit 7b99451] (2020)
+doi:10.4224/40001303 [commit 7b99451] (2020).
 ```
 
 or
@@ -33,7 +34,7 @@ or
 ```
 I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
-doi:10.4224/40001303 [release v2020] (2020)
+doi:10.4224/40001303 [release v2020] (2020).
 ```
 
 In either case, the citation year ought to match the year of the specified
@@ -48,15 +49,15 @@ Here is a sample BibTeX entry for citing EGSnrc:
 
 ```bibtex
 @misc{egsnrc,
-  title  = {EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport},
-  author = {Kawrakow, I and Rogers, DWO and Mainegra-Hing, E and Tessier, F and Townson, RW and Walters, BRB},
-  howpublished = {\href{https://doi.org/10.4224/40001303}{doi:10.4224/40001303} [release v2020]},
-  year = {2020}
+  title        = {EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport},
+  author       = {Kawrakow, I and Rogers, DWO and Mainegra-Hing, E and Tessier, F and Townson, RW and Walters, BRB},
+  year         = {2020},
+  howpublished = {\href{https://doi.org/10.4224/40001303}{doi:10.4224/40001303} [release v2020]}
 }
 ```
 
-If the `\href` command is not available, via `\usepackage{hyperref}`, then
-simply use `howpublished = {doi:10.4224/40001303 [release v2020]},`.
+If `\usepackage{hyperref}` if not available to provide the `\href` command, then
+simply use `howpublished = {doi:10.4224/40001303 [release v2020]}`.
 
 ## Citing EGSnrc with code modifications
 
