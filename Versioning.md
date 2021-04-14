@@ -5,15 +5,16 @@ Every change in a git repository is uniquely identified with a 40 hexadecimal
 digits hash value (a 160-bit SHA1 hash). This is useful to refer to a specific
 point in the EGSnrc code history, for example, commit
 [98c008213fef79506e6d9e87a444a139b0f79cc5](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5)
-(in practice it proves sufficient to quote the first 8 characters
-[98c00821](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5)
+(in practice it proves sufficient to quote the first 7 characters
+[98c0082](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5)
 to identify any particular commit, or more characters if there is a collision).
 The `git log -1` command shows the current commit hash if you have installed
 EGSnrc by cloning its repository.
 
-The commit hash is the most unambiguous way to refer to the EGSnrc version you
-are using: it is a permanent reference to a unique and atomic point in the
-evolution of the software.
+The commit hash is the most unambiguous way to refer to the EGSnrc version in
+question: it is a permanent reference to a unique and atomic point in the
+evolution of the software. See [[Citing EGSnrc]] for the recommended citation
+format.
 
 ## Versioning by year
 
@@ -23,29 +24,32 @@ the repository every year with "v" and the 4-digit year number, for example
 [Releases](https://github.com/nrc-cnrc/EGSnrc/releases) page. Significant
 changes or new features will only be added on release points, so in general
 parlance or in publications you may use this version number to identify the
-version of EGSnrc you are using. If you are using a version that is between
+version of EGSnrc you are using. If you are using a commit that is between
 yearly release points, then we recommend using the commit hash to refer to your
 version.
 
 If we need to release more than once every calendar year&mdash;for example if a
 critical bug is uncovered and fixed&mdash;we add a letter to the release
-number, as in `2019a`, `2019b`, etc.
+number, as in `2019a`, `2019b`, etc. See [[Citing EGSnrc]] for the recommended
+citation format.
 
 ## Reporting code modifications
 
-EGSnrc is a free software toolkit so that it can be modified to suit your
-needs. If you modify the source code in any way, then the proper way to refer
-to the software version is to provide the closest commit from the official
-repository (as the commit hash the yearly version tag), and to list your
-changes. Ideally, changes are provided as a patch file, which makes it easy to
-re-build the exact version of EGSnrc to which you are referring. If EGSnrc is
-installed via `git clone`, then it is easy to generate a list of differences
-and a patch file with git commands.
+EGSnrc is a free software toolkit and therefore it can be modified to suit
+specific needs. If the source code is modified at all, then the proper way to
+cite the software version is to provide the closest commit from the official
+repository (as the commit hash or the yearly release tag), along with a list of
+revisions.
 
-As an example, say I am using EGSnrc v2020 (which corresponds to commit
-7b994519), but that I made some change in some source code files. Upon going
-inside the top EGSnrc directory (where the HEN_HOUSE is located), I can
-generate a list of changes with the `git diff` command, which yields:
+Ideally, changes are provided as a patch file, which makes it easy to re-build
+the exact version of EGSnrc which is referred to. If EGSnrc is installed via
+`git clone`, then it is easy to generate a list of differences and a patch file
+with git commands.
+
+By way of example, say I am using EGSnrc v2020 (which corresponds to commit
+7b994519), but that I made some change in some files. Upon going inside the top
+EGSnrc directory (where the HEN_HOUSE is located), I can generate a list of
+changes with the `git diff` command, which yields:
 
 ```diff
 diff --git a/HEN_HOUSE/src/egsnrc.mortran b/HEN_HOUSE/src/egsnrc.mortran
@@ -76,11 +80,11 @@ index 4aff08c..d2944bf 100644
  "*****************************************************************************"
 ```
 
-This indicates that I have modified 2 files compared to the pristine reference
-version v2020: `HEN_HOUSE/src/egsnrc.mortran` and
-`HEN_HOUSE/src/emf_macros.mortran`, and the details of the modifications is
-listed in each case. This output is already in the expected format for
-patching, so you can simply copy-paste the output in a file or redirect the
+This indicates that there are 2 files that have been modified compared to the
+pristine reference version v2020: `HEN_HOUSE/src/egsnrc.mortran` and
+`HEN_HOUSE/src/emf_macros.mortran`, and the details of the change is
+shown for each file. This output is already in the expected format for
+patching, so one can simply copy-paste the output in a file or redirect the
 output to create a patch file:
 
 ```bash
@@ -89,7 +93,7 @@ git diff > mypatch
 
 This file should then be supplied as electronic Supplementary Material in a
 publication, or else provided upon request to other researchers seeking to use
-my specific EGSnrc version, including my changes. At the other end, one can
+my exact EGSnrc version, including my modifications. At the other end, one can
 apply `mypatch` by checking out the `v2020` version of EGSnrc and issuing the
 following command
 
@@ -108,7 +112,7 @@ This poses a problem in terms of tracking code modification in those
 applications, because git only keep tracks of the pristine copy of the
 application source code in `HEN_HOUSE/user_codes/`, but users normally modify
 the source code located in `egs_home/` after installation. Hence, in reporting
-code modifications, you ought to also compare your `egs_home/` source code
+code modifications, one ought to also compare source code within `egs_home/`
 against the pristine versions preserved in `HEN_HOUSE/user_codes/`. The
 following commands will provide this comparison:
 
@@ -160,5 +164,5 @@ diff -u -r HEN_HOUSE/user_codes/egs_chamber/egs_chamber.cpp egs_home/egs_chamber
          if(pu_flag&&j) {
 ```
 
-I would then report these changes in my publications (or at least the ones pertaining to the application(s) that I used to generate data for that publication).
+I should then report these changes in my publication (or at least the ones pertaining to the application(s) that I used to generate data for that publication). Ideally this would be submitted as electronic Supplementary Material alongside the publication.
 
