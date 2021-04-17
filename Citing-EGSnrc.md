@@ -1,4 +1,3 @@
-
 ## General citation
 
 Please cite the EGSnrc software using its Digital Object Identifier (doi):
@@ -6,44 +5,54 @@ Please cite the EGSnrc software using its Digital Object Identifier (doi):
 ```
 I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
-doi:10.4224/40001303 (2020).
+doi:10.4224/40001303 (2000).
 ```
 
-The first two authors are I Kawrakow and DWO Rogers, and that the remaining
-authors are listed alphabetically. The year should match the most recent
-release of EGSnrc (which is typically the current year). The identifier
-[doi:10.4224/40001303](https://doi.org/10.4224/40001303) resolves to
-[github.com/nrc-cnrc/EGSnrc/](), but it is preferable to cite the perennial
-doi, in case the code repository is moved to another location in the future.
+The first authors are I Kawrakow and DWO Rogers, and the remaining authors are
+listed alphabetically. The reference year 2000 corresponds to the initial
+release of EGSnrc. The identifier
+[doi:10.4224/40001303](https://doi.org/10.4224/40001303) currently resolves to
+the address [github.com/nrc-cnrc/EGSnrc/](), but it is preferable to cite the
+perennial doi, in case the repository is moved to another location in the
+future.
 
 ## Citing a specific version
 
 See [[Versioning]] to understand how the EGSnrc software is versioned. If the
-citation pertains to simulation results obtained with the EGSnrc software,
-indicate the specific version used, noting either the commit hash or yearly
-release tag, for example:
+citation pertains to work carried out with the EGSnrc software, indicate the
+specific version used, specified with the yearly
+[release tag](https://github.com/nrc-cnrc/EGSnrc/tags) (note that the citation
+date remains the original release year 2000):
 
 ```
 I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
-doi:10.4224/40001303 [commit 7b99451] (2020).
+doi:10.4224/40001303 [release v2021] (2000).
 ```
 
-or
+To the extent possible, published work should be based on an offical release of
+EGSnrc. However, in some cases you might need to cite a specific version
+*between* official releases, or even your own
+[code modifications](#citing-egsnrc-with-code-modifications). For instance,
+perhaps your work relates to a feature that is still in development
+(on the `develop` branch). In this case, cite the explicit commit hash (at
+least 7 characters), for example:
 
 ```
 I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
-doi:10.4224/40001303 [release v2020] (2020).
+doi:10.4224/40001303 [commit 7b99451] (2000).
 ```
 
-In either case, the citation year ought to match the year of the specified
-commit or release. If using a commit hash, ensure that it exists on the
-`master` or `develop` branch of the EGSnrc repository. Commits on other
-branches are considered temporary and will likely be pruned when they are
-merged into the main project branches.
+Again, the citation date remains the initial release year 2000. If using a
+commit hash, ensure that it exists on the
+[masterbranch](https://github.com/nrc-cnrc/EGSnrc/commits/master) or the
+[develop branch](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the
+repository. *All other commits are considered temporary and will eventually be
+pruned from the project.* At any rate, **do not cite branch names**, since
+those point to new commits as the software evolves.
 
-## BibTex entry
+### BibTex entry
 
 Here is a sample BibTeX entry for citing EGSnrc:
 
@@ -51,21 +60,158 @@ Here is a sample BibTeX entry for citing EGSnrc:
 @misc{egsnrc,
   title        = {EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport},
   author       = {Kawrakow, I and Rogers, DWO and Mainegra-Hing, E and Tessier, F and Townson, RW and Walters, BRB},
-  year         = {2020},
-  howpublished = {\href{https://doi.org/10.4224/40001303}{doi:10.4224/40001303} [release v2020]}
+  year         = {2000},
+  howpublished = {\href{https://doi.org/10.4224/40001303}{doi:10.4224/40001303} [release v2021]}
 }
 ```
 
 If `\usepackage{hyperref}` if not available to provide the `\href` command, then
-simply use `howpublished = {doi:10.4224/40001303 [release v2020]}`.
+simply use `howpublished = {doi:10.4224/40001303 [release v2021]}`.
 
 ## Citing EGSnrc with code modifications
 
-EGSnrc is a free software toolkit and therefore it can be modified to suit
-specific needs. If the source code is modified at all, then the proper way to
-cite the software version is to provide the closest commit from the official
-repository (as the commit hash or the yearly release tag), along with a list of
-revisions. See [Reporting code modifications](https://github.com/ftessier/EGSnrc/wiki/Versioning#reporting-code-modifications) for the recommended way to do this.
+EGSnrc is a free software toolkit, the whole point of which is that it can be
+modified for specific purposes. If the source code is modified at all, then the
+proper way to cite the software version is to provide the closest commit from
+the official repository (as the commit hash or the yearly release tag), along
+with a list of revisions. Reporting local revisions ensures that anyone is able
+to reproduce the exact state of the software that is cited, even if has been
+modified.
+
+### Reporting code modifications
+
+Ideally, changes are provided as a patch file, which makes it easy to re-build
+the exact version of EGSnrc which is referred to. If EGSnrc is installed via
+`git clone`, then it is easy to generate a list of differences and a patch file
+with git commands.
+
+By way of example, say I am using EGSnrc v2020 (which corresponds to commit
+7b994519), but that I changed some files. Upon going inside the top EGSnrc
+directory (where the HEN_HOUSE is located), I can generate a list of changes
+with the `git diff` command, which yields:
+
+```diff
+diff --git a/HEN_HOUSE/src/egsnrc.mortran b/HEN_HOUSE/src/egsnrc.mortran
+index fd81573..36f9411 100644
+--- a/HEN_HOUSE/src/egsnrc.mortran
++++ b/HEN_HOUSE/src/egsnrc.mortran
+@@ -407,6 +407,8 @@ IF( ibr_nist >= 1 ) [
+     IF( jj >  $MXBRES ) [ jj = $MXBRES; ajj = -1; ]
+ ]
+
++"Add a comment in the code"
++
+ DO ibr = 1,nbr_split [
+
+     IF( ibr_nist >= 1 ) [ "use the NIST or NRC bremsstrahlung cross section"
+diff --git a/HEN_HOUSE/src/emf_macros.mortran b/HEN_HOUSE/src/emf_macros.mortran
+index 4aff08c..d2944bf 100644
+--- a/HEN_HOUSE/src/emf_macros.mortran
++++ b/HEN_HOUSE/src/emf_macros.mortran
+@@ -123,7 +123,7 @@ REPLACE {$EMFLMT} WITH {EMLMTIN}
+ "THIS MACRO IS THE UPPER LIMIT ON THE AVERAGE AMOUNT OF CHANGE OF THE         "
+ "DIRECTION VECTOR DUE TO MULTIPLE SCATTERING.                                 "
+ "                                                                             "
+-REPLACE {$EMMLMT} WITH {0.20}
++REPLACE {$EMMLMT} WITH {0.10}
+ ;
+ "                                                                             "
+ "*****************************************************************************"
+```
+
+This indicates that there are 2 files that have been modified compared to the
+pristine reference version v2020: `HEN_HOUSE/src/egsnrc.mortran` and
+`HEN_HOUSE/src/emf_macros.mortran`, and the changes are spelled out for each
+file. This output is already in the expected format for patching, so I can
+simply copy-paste the output in a file or redirect the output to create a patch
+file:
+
+```bash
+git diff > mypatch
+```
+
+This patch file should then be supplied as electronic Supplementary Material in
+a publication, or else provided upon request to other researchers seeking to
+use this exact EGSnrc version, including the modifications. At the other end,
+one can apply `mypatch` by checking out the `v2020` version of EGSnrc and
+issuing the following command inside the repository (typically the top-level
+`EGSnrc` directory):
+
+```bash
+git apply-patch /path/to/mypatch`    # where /path/to/mypatch is the location of the patch file
+```
+
+### Reporting application code modifications
+
+When EGSnrc is installed, the ready-made applications are extracted from
+`HEN_HOUSE/user_codes/` to a newly created `egs_home/` directory (or any other
+name picked during the configuration). This `egs_home/` directory is entirely
+ignored by git, because in time it typically contains simulation results and
+other user files.
+
+This poses a riddle in terms of tracking code modification in those
+applications (DOSXYZnrc, egs_chamber, etc.), because git only keeps track of
+the pristine copy of the application source code in `HEN_HOUSE/user_codes/`;
+however, users would normally modify the source code located in the `egs_home/`
+after installation. Hence, in reporting code modifications, one should also
+compare the source code within `egs_home/` against the pristine versions
+preserved in `HEN_HOUSE/user_codes/`. The following command performs this
+comparison:
+
+```bash
+diff -u -r $HEN_HOUSE/user_codes $EGS_HOME | grep -v "Only in $EGS_HOME"
+```
+
+For example, say I modified my `$EGS_HOME` copies of files `dosxyznrc/dosxyznrc.mortran` and `egs_chamber/egs_chamber.cpp`; the above command reports my modifications:
+
+```diff
+diff -u -r HEN_HOUSE/user_codes/dosxyznrc/dosxyznrc_user_macros.mortran egs_home/dosxyznrc/dosxyznrc_user_macros.mortran
+--- HEN_HOUSE/user_codes/dosxyznrc/dosxyznrc_user_macros.mortran	2021-02-24 09:33:23.242197258 -0500
++++ egs_home/dosxyznrc/dosxyznrc_user_macros.mortran	2021-04-13 17:55:02.537531262 -0400
+@@ -87,11 +87,11 @@
+ "
+ REPLACE {$STAT}    WITH {10}  "Number of batches to use in calcn of statistics"
+                               "It works with $STAT = 1 but gives no stats"
+-REPLACE {$MXMED}   WITH {20}   "Maximum number of media
++REPLACE {$MXMED}   WITH {30}   "Maximum number of media
+ REPLACE {$MXSTACK} WITH {10000}  "Maximum particle stack size
+-REPLACE {$IMAX}    WITH {128} "Maximum number of x cells
+-REPLACE {$JMAX}    WITH {128} "Maximum number of y cells
+-REPLACE {$KMAX}    WITH {128} "Maximum number of z cells
++REPLACE {$IMAX}    WITH {256} "Maximum number of x cells
++REPLACE {$JMAX}    WITH {256} "Maximum number of y cells
++REPLACE {$KMAX}    WITH {256} "Maximum number of z cells
+ REPLACE {$MAXDOSE} WITH {{COMPUTE $IMAX*$JMAX*$KMAX+1}}
+          "Number of dose regions, can be set to < $IMAX*$JMAX*$KMAX if "
+          "necessary to reduce memory requirement, +1 for outside region"
+diff -u -r HEN_HOUSE/user_codes/egs_chamber/egs_chamber.cpp egs_home/egs_chamber/egs_chamber.cpp
+--- HEN_HOUSE/user_codes/egs_chamber/egs_chamber.cpp	2021-02-24 09:33:23.309196472 -0500
++++ egs_home/egs_chamber/egs_chamber.cpp	2021-04-13 17:53:46.335426586 -0400
+@@ -2592,6 +2592,7 @@
+
+ /*! Output the results of a simulation. */
+ void EGS_ChamberApplication::outputResults() {
++    egsInformation("\n\n Added an output message in the log.\n\n");
+     egsInformation("\n\n last case = %lld fluence = %g\n\n",
+             current_case,source->getFluence());
+     //*HB_start************************
+@@ -2607,7 +2608,7 @@
+     for(int j=0; j<ngeom; j++) {
+         double r,dr; dose->currentResult(j,r,dr);
+         if( r > 0 ) dr = 100*dr/r; else dr = 100;
+-        EGS_Float norm = 1.602e-10*current_case/source->getFluence();
++        EGS_Float norm = 1.60217662e-10*current_case/source->getFluence();
+         norm /= mass[j];
+ 	//*HB_start************************
+         if(pu_flag&&j) {
+```
+
+Hence, one ought to report such differences in a publication (or at least the
+ones pertaining to the application(s) used for that publication). Ideally this
+would be submitted as electronic Supplementary Material alongside the
+publication, or as an appendix if it is only a few lines long.
+
+
 
 <!-- ## Citing EGSnrc related papers
 
