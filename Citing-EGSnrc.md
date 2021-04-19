@@ -73,7 +73,7 @@ simply use `howpublished = {doi:10.4224/40001303 [release v2021]}`.
 EGSnrc is a free software toolkit, the whole point of which is that it can be
 modified for specific purposes. If the source code is modified at all, then the
 proper way to cite the software version is to provide the closest commit from
-the official repository (as the commit hash or the yearly release tag), along
+the official repository (as the yearly release tag or the commit hash), along
 with a list of revisions. Reporting local revisions ensures that anyone is able
 to reproduce the exact state of the software that is cited, even if has been
 modified.
