@@ -266,3 +266,8 @@ I Kawrakow, BRB Walters. [Efficient photon beam dose calculations using DOSXYZnr
 BRB Walters, I Kawrakow. [A "HOWFARLESS" option to increase efficiency of homogeneous phantom calculations with DOSXYZnrc](https://doi.org/10.1118/1.2776258). *Medical Physics* **34**, 3794&#8211;3807 (2007).
 
 J Lobo, IA Popescu. [Two new DOSXYZnrc sources for 4D Monte Carlo simulations of continuously variable beam configurations, with applications to RapidArc, VMAT, TomoTherapy and CyberKnife](https://doi.org/10.1088/0031-9155/55/16/S01). *Physics in Medicine & Biology* **55**, 4431&#8211;4444 (2010).
+
+### EDKnrc
+
+E Mainegra-Hing, DWO Rogers, I Kawrakow. [Calculation of photon energy deposition kernels and electron dose point kernels in water](https://doi.org/10.1118/1.1861412). *Medical Physics* **32**, 685&#8211;699 (2005).
+
