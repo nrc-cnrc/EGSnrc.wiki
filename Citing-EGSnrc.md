@@ -218,7 +218,7 @@ specific references for the various software components and features of EGSnrc:
 
 ### EGSnrc core
 
-I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. I. EGSnrc, the new EGS4 version](https://doi.org/10.1118/1.598917). , *Medical Physics* **27**, 485&#8211;498 (2000).
+I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. I. EGSnrc, the new EGS4 version](https://doi.org/10.1118/1.598917). *Medical Physics* **27**, 485&#8211;498 (2000).
 
 I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. II. Application to ion chamber response simulations](https://doi.org/10.1118/1.598918). *Medical Physics* **27**, 499&#8211;513 (2000).
 
@@ -245,9 +245,9 @@ RS Thing, E Mainegra-Hing [Optimizing cone beam CT scatter estimation in egs_cbc
 
 DWO Rogers, BA Faddegon, GX Ding, C-M MA, J We, TR Mackie. [BEAM: a Monte Carlo code to simulate radiotherapy treatment units](https://doi.org/10.1118/1.597552). *Medical Physics* **22**, 503&#8211;524 (1995).
 
-BRB Walters, I Kawrakow, DWO Rogers. [History by history statistical estimators in the BEAM code system](https://doi.org/10.1118/1.1517611). , *Medical Physics* **29**, 2745&#8211;2752 (2002).
+BRB Walters, I Kawrakow, DWO Rogers. [History by history statistical estimators in the BEAM code system](https://doi.org/10.1118/1.1517611). *Medical Physics* **29**, 2745&#8211;2752 (2002).
 
-I Kawrakow, DWO Rogers, BRB Walters. [Large efficiency improvements in BEAMnrc using directional bremsstrahlung splitting: directional bremsstrahlung splitting](https://doi.org/10.1118/1.1788912). , *Medical Physics* **31**, 2883&#8211;2898 (2004).
+I Kawrakow, DWO Rogers, BRB Walters. [Large efficiency improvements in BEAMnrc using directional bremsstrahlung splitting: directional bremsstrahlung splitting](https://doi.org/10.1118/1.1788912). *Medical Physics* **31**, 2883&#8211;2898 (2004).
 
 E Heath, J Seuntjens. [Development and validation of a BEAMnrc component module for accurate Monte Carlo modelling of the Varian dynamic Millennium multileaf collimator](https://doi.org/10.1088/0031-9155/48/24/004). *Physics in Medicine & Biology* **48**, 4045&#8211;4064 (2004).
 
