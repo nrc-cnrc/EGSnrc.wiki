@@ -1,5 +1,3 @@
-## General citation
-
 Please cite the EGSnrc software using its Digital Object Identifier (doi):
 
 ```
@@ -14,7 +12,8 @@ release of EGSnrc. The identifier
 [doi:10.4224/40001303](https://doi.org/10.4224/40001303) currently resolves to
 the address [github.com/nrc-cnrc/EGSnrc/](), but it is preferable to cite the
 perennial doi, in case the repository is moved to another location in the
-future.
+future. Consider also citing the [relevant scientific papers](#EGSnrc-papers)
+pertaining to the aspects or components of EGSnrc you are referring to.
 
 ## Citing a specific version
 
@@ -67,6 +66,7 @@ Here is a sample BibTeX entry for citing EGSnrc:
 
 If `\usepackage{hyperref}` if not available to provide the `\href` command, then
 simply use `howpublished = {doi:10.4224/40001303 [release v2021]}`.
+
 
 ## Citing EGSnrc with code modifications
 
@@ -211,18 +211,29 @@ ones pertaining to the application(s) used for that publication). Ideally this
 would be submitted as electronic Supplementary Material alongside the
 publication, or as an appendix if it is only a few lines long.
 
+## EGSnrc papers
 
+Below is a list of key peer-reviewed scientific articles that provide more
+specific references for the various software components of EGSnrc:
 
-<!-- ## Citing EGSnrc related papers
+### EGSnrc core
 
-Depending on which part of EGSnrc you are using, consider citing the following relevant scientific articles:
+I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. I. EGSnrc, the new EGS4 version](https://doi.org/10.1118/1.598917). , *Medical Physics* **27**, 485-498 (2000).
 
-### EGSnrc algorithm
+I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. II. Application to ion chamber response simulations](https://doi.org/10.1118/1.598918). *Medical Physics* **27**, 499-513 (2000).
 
-### egs++ class library
+### egs_chamber
 
-### egs_chamber application
+J Wulff, K Zink, I Kawrakow. [Efficiency improvements for ion chamber calculations in high energy photon beams](https://doi.org/10.1118/1.2874554). *Medical Physics* **35**, 1328-1336 (2008).
+
+### egs_fac
+
+E Mainegra-Hing, N Reynaert, I Kawrakow. [Novel approach for the Monte Carlo calculation of free-air chamber correction factors](https://doi.org/10.1118/1.2955551). *Medical Physics* **35**, 3650-3660 (2008).
 
 ### BEAMnrc
 
-### DOSXYZnrc -->
+DWO Rogers, BA Faddegon, GX Ding, C-M MA, J We, TR Mackie. [BEAM: a Monte Carlo code to simulate radiotherapy treatment units](https://doi.org/10.1118/1.597552). , *Medical Physics* **22**, 503-524 (1995).
+
+### DOSXYZnrc
+
+AF Bielajew, DWO Rogers. [A standard timing benchmark for EGS4 Monte Carlo calculations](https://doi.org/10.1118/1.596860). , *Medical Physics* **19**, 303-304 (1992).
