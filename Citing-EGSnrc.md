@@ -13,7 +13,7 @@ release of EGSnrc. The identifier
 the address [github.com/nrc-cnrc/EGSnrc/](), but it is preferable to cite the
 perennial doi, in case the repository is moved to another location in the
 future. Consider also citing the [relevant scientific papers](#EGSnrc-papers)
-pertaining to the aspects or components of EGSnrc you are referring to.
+pertaining to the components and features of EGSnrc to which you are referring.
 
 ## Citing a specific version
 
@@ -214,26 +214,48 @@ publication, or as an appendix if it is only a few lines long.
 ## EGSnrc papers
 
 Below is a list of key peer-reviewed scientific articles that provide more
-specific references for the various software components of EGSnrc:
+specific references for the various software components and features of EGSnrc:
 
 ### EGSnrc core
 
-I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. I. EGSnrc, the new EGS4 version](https://doi.org/10.1118/1.598917). , *Medical Physics* **27**, 485-498 (2000).
+I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. I. EGSnrc, the new EGS4 version](https://doi.org/10.1118/1.598917). , *Medical Physics* **27**, 485&#8211;498 (2000).
 
-I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. II. Application to ion chamber response simulations](https://doi.org/10.1118/1.598918). *Medical Physics* **27**, 499-513 (2000).
+I Karwakow. [Accurate condensed history Monte Carlo simulation of electron transport. II. Application to ion chamber response simulations](https://doi.org/10.1118/1.598918). *Medical Physics* **27**, 499&#8211;513 (2000).
+
+LA Buckley, I Kawrakow, DWO Rogers. [CSnrc: Correlated sampling Monte Carlo calculations using EGSnrc: Implementation of correlated sampling in EGSnrc](https://doi.org/10.1118/1.1813891). *Medical Physics* **31**, 3425&#8211;3435 (2004).
+
+VN Malkov, DWO Rogers. [Charged particle transport in magnetic fields in EGSnrc](https://doi.org/10.1118/1.4954318). *Medical Physics* **43**, 4447&#8211;4458 (2016).
 
 ### egs_chamber
 
-J Wulff, K Zink, I Kawrakow. [Efficiency improvements for ion chamber calculations in high energy photon beams](https://doi.org/10.1118/1.2874554). *Medical Physics* **35**, 1328-1336 (2008).
+J Wulff, K Zink, I Kawrakow. [Efficiency improvements for ion chamber calculations in high energy photon beams](https://doi.org/10.1118/1.2874554). *Medical Physics* **35**, 1328&#8211;1336 (2008).
 
 ### egs_fac
 
-E Mainegra-Hing, N Reynaert, I Kawrakow. [Novel approach for the Monte Carlo calculation of free-air chamber correction factors](https://doi.org/10.1118/1.2955551). *Medical Physics* **35**, 3650-3660 (2008).
+E Mainegra-Hing, N Reynaert, I Kawrakow. [Novel approach for the Monte Carlo calculation of free-air chamber correction factors](https://doi.org/10.1118/1.2955551). *Medical Physics* **35**, 3650&#8211;3660 (2008).
 
 ### BEAMnrc
 
-DWO Rogers, BA Faddegon, GX Ding, C-M MA, J We, TR Mackie. [BEAM: a Monte Carlo code to simulate radiotherapy treatment units](https://doi.org/10.1118/1.597552). , *Medical Physics* **22**, 503-524 (1995).
+DWO Rogers, BA Faddegon, GX Ding, C-M MA, J We, TR Mackie. [BEAM: a Monte Carlo code to simulate radiotherapy treatment units](https://doi.org/10.1118/1.597552). *Medical Physics* **22**, 503&#8211;524 (1995).
+
+BRB Walters, I Kawrakow, DWO Rogers. [History by history statistical estimators in the BEAM code system](https://doi.org/10.1118/1.1517611). , *Medical Physics* **29**, 2745&#8211;2752 (2002).
+
+I Kawrakow, DWO Rogers, BRB Walters. [Large efficiency improvements in BEAMnrc using directional bremsstrahlung splitting: directional bremsstrahlung splitting](https://doi.org/10.1118/1.1788912). , *Medical Physics* **31**, 2883&#8211;2898 (2004).
+
+E Heath, J Seuntjens. [Development and validation of a BEAMnrc component module for accurate Monte Carlo modelling of the Varian dynamic Millennium multileaf collimator](https://doi.org/10.1088/0031-9155/48/24/004). *Physics in Medicine & Biology* **48**, 4045&#8211;4064 (2004).
+
+ESM Ali, DWO Rogers. [Efficiency improvements of x-ray simulations in EGSnrc user-codes using bremsstrahlung cross-section enhancement (BCSE)](https://doi.org/10.1118/1.2736778). *Medical Physics* **34**, 2143&#8211;2154 (2007).
+
+BRB Walters. [Increasing efficiency of BEAMnrc-simulated Co-60 beams using directional source biasing](https://doi.org/10.1118/1.4930060). *Medical Physics* **42**, 5817&#8211;5827 (2015).
 
 ### DOSXYZnrc
 
-AF Bielajew, DWO Rogers. [A standard timing benchmark for EGS4 Monte Carlo calculations](https://doi.org/10.1118/1.596860). , *Medical Physics* **19**, 303-304 (1992).
+AF Bielajew, DWO Rogers. [A standard timing benchmark for EGS4 Monte Carlo calculations](https://doi.org/10.1118/1.596860). *Medical Physics* **19**, 303&#8211;304 (1992).
+
+BRB Walters, I Kawrakow, DWO Rogers. [History by history statistical estimators in the BEAM code system](https://doi.org/10.1118/1.1517611). *Medical Physics* **29**, 2745&#8211;2752 (2002).
+
+I Kawrakow, BRB Walters. [Efficient photon beam dose calculations using DOSXYZnrc with BEAMnrc](https://doi.org/10.1118/1.2219778). *Medical Physics* **33**, 3046&#8211;3056 (2006).
+
+BRB Walters, I Kawrakow. [A "HOWFARLESS" option to increase efficiency of homogeneous phantom calculations with DOSXYZnrc](https://doi.org/10.1118/1.2776258). *Medical Physics* **34**, 3794&#8211;3807 (2007).
+
+J Lobo, IA Popescu. [Two new DOSXYZnrc sources for 4D Monte Carlo simulations of continuously variable beam configurations, with applications to RapidArc, VMAT, TomoTherapy and CyberKnife](https://doi.org/10.1088/0031-9155/55/16/S01). *Physics in Medicine & Biology* **55**, 4431&#8211;4444 (2010).
