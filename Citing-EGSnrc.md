@@ -234,6 +234,13 @@ J Wulff, K Zink, I Kawrakow. [Efficiency improvements for ion chamber calculatio
 
 E Mainegra-Hing, N Reynaert, I Kawrakow. [Novel approach for the Monte Carlo calculation of free-air chamber correction factors](https://doi.org/10.1118/1.2955551). *Medical Physics* **35**, 3650&#8211;3660 (2008).
 
+### egs_cbct
+
+E Mainegra-Hing, I Kawrakow. [Variance reduction techniques for fast Monte Carlo
+CBCT scatter correction calculations](https://doi.org/10.1088/0031-9155/55/16/S05). *Physics in Medicine & Biology* **55**, 4495&#8211;4507 (2010).
+
+RS Thing, E Mainegra-Hing [Optimizing cone beam CT scatter estimation in egs_cbct for a clinical and virtual chest phantom](https://doi.org/10.1118/1.4881142). *Medical Physics* **41**, 071902 (2014).
+
 ### BEAMnrc
 
 DWO Rogers, BA Faddegon, GX Ding, C-M MA, J We, TR Mackie. [BEAM: a Monte Carlo code to simulate radiotherapy treatment units](https://doi.org/10.1118/1.597552). *Medical Physics* **22**, 503&#8211;524 (1995).
