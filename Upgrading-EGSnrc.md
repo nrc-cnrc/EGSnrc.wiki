@@ -60,7 +60,7 @@ file), then the only general recommendation we can provide to upgrade the
 software reliably is to:
 
 1. Move your existing `EGSnrc` directory to a backup location (or simply rename it);
-2. Download and configure the new version as per the installation instructions;
+2. Download and configure the new version as per the [installation instructions](https://github.com/nrc-cnrc/EGSnrc/wiki/Installation-overview);
 3. Carefully migrate your `egs_home/` user files (for example simulation inputs) from the backup location.
 
 The command `diff -r` might prove useful to list all changes between your old
