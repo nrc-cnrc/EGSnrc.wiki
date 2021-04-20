@@ -459,7 +459,7 @@ If you are very familiar with EGSnrc and git, the procedure can be summarized as
 Below we provide detailed instructions for each step, in order to upgrade EGSnrc with git 
 when a new version is released.
 
-### 1. Pull in changes from the new version
+### 1. Pull in changes for the new version
 
 Checkout the `master` branch (or whichever branch on which you based your
 initial installation), and pull the new version from the EGSnrc repository:
@@ -477,8 +477,8 @@ changes committed in the repository for the new release):
 
 ### 2. Merge new version into `myegsnrc` branch
 
-Checkout the `myegsnrc` branch, your pristine configuration branch, and merge
-the new changes from the new version from `master`:
+Checkout the `myegsnrc` branch, your pristine configuration branch, and *merge*
+in the changes from the new version:
 
 ```bash
 > git checkout myegsnrc
