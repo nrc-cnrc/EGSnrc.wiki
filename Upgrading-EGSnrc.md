@@ -72,7 +72,7 @@ to your upgraded installation.
 If EGSnrc is installed via the `git clone` command (recommended), it is also
 possible to upgrade by moving the existing `EGSnrc` directory, etc., as
 mentioned above. However, it is much more convenient to leverage the `git`
-version control software to manage and automate the process: *that's what it's
+version control software to manage this process: *that's what it's
 for!*
 
 ## Install EGSnrc for easy upgrades
