@@ -569,6 +569,6 @@ entering the application directory, and issuing the `make` command).
 ### 7. Commit further local modifications
 
 At this point, your EGSnrc installation is upgraded to the new version. You
-should continue commit local changes until the next upgrade, as described in
+should continue to commit local changes until the next upgrade, as described in
 the installation section, [steps 7 to 10.](#7-modify-the-code-as-needed) When a
 new version is released, simply repeat the upgrade process.
