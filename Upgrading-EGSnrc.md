@@ -81,7 +81,6 @@ These instructions are geared towards a
 [linux installation of EGSnrc](https://github.com/nrc-cnrc/EGSnrc/wiki/Install-EGSnrc-on-Linux),
 configured via the
 [shell script method](https://github.com/nrc-cnrc/EGSnrc/wiki/Install-EGSnrc-on-Linux#option-2-configure-using-the-shell-script).
-
 If you are very familiar with EGSnrc and `git`, the procedure can be
 summarized as follows:
 
@@ -447,7 +446,20 @@ preserving your local changes.* Here is how to do that.
 But first, **save a backup copy** of your current `EGSnrc/` directory for peace
 of mind, in case something goes wrong during the upgrade!
 
-### 1. Pull in the new version
+If you are very familiar with EGSnrc and git, the procedure can be summarized as follows:
+
+1. Pull the new version into `master`
+2. Merge `master` into `myegsnrc`
+3. Reconfigure EGSnrc
+4. Commit the new configuration on `myegsnrc`
+5. Merge `myegsnrc` into `mychanges`
+6. Compile user applications
+7. Commit further local modifications (until the next upgrade)
+
+Below we provide detailed instructions for each step, in order to upgrade EGSnrc with git 
+when a new version is released.
+
+### 1. Pull in changes from the new version
 
 Checkout the `master` branch (or whichever branch on which you based your
 initial installation), and pull the new version from the EGSnrc repository:
