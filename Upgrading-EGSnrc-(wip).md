@@ -7,7 +7,7 @@ their specific needs. Distributing the software as source code meets these free
 software objectives, but it makes upgrading a little more complicated, because
 the newer files must in turn be compiled to build the upgraded software.
 
-## EGSnrc structure
+# EGSnrc structure
 
 It is useful to know a little bit about the EGSnrc file structure in order to
 better understand the upgrade process. When you
@@ -53,7 +53,7 @@ under `egs_home/`. For example, the input and output files for the
 `egs_chamber` application would be located in the `egs_home/egs_chamber/`
 directory. , since these applications are compiled and run from `egs_home`.
 
-## Upgrading a standalone installation
+# Upgrading a standalone installation
 
 If EGSnrc was installed from a standalone archive (downloaded `.zip` or `.tar`
 file), then the only general recommendation we can provide to upgrade the
@@ -67,7 +67,7 @@ The command `diff -r` might prove useful to list all changes between your old
 and new directories, to ensure you migrate all local modifications
 to your upgraded installation.
 
-## Upgrading a git installation
+# Upgrading a git installation
 
 If EGSnrc is installed via the `git clone` command (recommended), it is also
 possible to upgrade by moving the existing `EGSnrc` directory, etc., as
@@ -75,7 +75,7 @@ mentioned above. However, it is much more convenient to leverage the `git`
 version control software to manage and automate the process: *that's what it's
 for!*
 
-### Install EGSnrc for easy upgrades
+## Install EGSnrc for easy upgrades
 
 These instructions are geared towards a
 [linux installation of EGSnrc](https://github.com/nrc-cnrc/EGSnrc/wiki/Install-EGSnrc-on-Linux),
@@ -101,7 +101,7 @@ record local code modifications with `git`, to make it easier to upgrade to a
 new release. It is a bit more work up front, but it pays off with a smooth
 upgrade path later on!
 
-#### 1. Clone the repository
+### 1. Clone the repository
 
 We first clone the EGSnrc repository and go inside the newly created directory
 (don't type the `>` symbol, it is only meant to indicate commands that should
@@ -135,7 +135,7 @@ official releases and is considered *unstable*), we could issue the command
 version for that matter). *Note that for published work we strongly recommend
 using an official release on the `master` branch.*
 
-#### 2. Create a local branch
+### 2. Create a local branch
 
 We now create a new branch, let's call it `myegsnrc`, to preserve our local
 configuration, and move to that branch:
@@ -165,7 +165,7 @@ Here the commit *hash* `a6fc389c6465c949645380976f38a013a639759c` (commonly
 abbreviated to its first 7 characters) is the unique signature of this node in
 the evolution of the software.
 
-#### 3. Configure EGSnrc
+### 3. Configure EGSnrc
 
 We configure the software [as usual](https://github.com/nrc-cnrc/EGSnrc/wiki/Install-EGSnrc-on-Linux#option-2-configure-using-the-shell-script), except:
 
@@ -230,7 +230,7 @@ untracked files which contain configuration information and, beyond a bunch of
 intermediate compilation file, that the entire `egs_home` directory is also
 ignored by git.
 
-#### 4. Commit the configuration
+### 4. Commit the configuration
 
 What we want is to keep track of these newly created configuration file and
 application source code files under `egs_home/`. Hence we tell git to `add`
@@ -264,7 +264,7 @@ the initials of the person who created the commit).
 
 ![](images/egs-upgrade-02.png)
 
-#### 5. Compile user applications
+### 5. Compile user applications
 
 Since we have skipped compiling EGSnrc applications in `egs_home/` during the
 configuration step, we must compile them now, with the following command:
@@ -278,7 +278,7 @@ during the configuration, and then select the option to compile all or only
 some of the user applications (we can always compile additional ones later by
 entering the application directory, and issuing the `make` command).
 
-#### 6. Create a branch to track local modifications
+### 6. Create a branch to track local modifications
 
 In order to upgrade EGSnrc smoothly while preserving our local modifications,
 we must `commit` our local changes to EGSnrc files. To this end, we create a
@@ -290,12 +290,12 @@ new branch, say `mychanges`, and move to this new branch:
 Switched to branch 'mychanges'
 ```
 
-#### 7. Modify the code as needed
+### 7. Modify the code as needed
 
 We now modify the EGSnrc files to suit our purposes. For the sake of
 illustration, suppose we change the core source code file
 `HEN_HOUSE/src/egsnrc.mortran`, and the sources of the `dosxyznrc` and
-`egs_chamber` applicationss under `egs_home/`. Then, `git status` lists the
+`egs_chamber` applications under `egs_home/`. Then, `git status` lists the
 modified files:
 
 ```bash
@@ -311,7 +311,7 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
-#### 8. Commit local modifications
+### 8. Commit local modifications
 
 We commit our local source code changes on the current branch `mychanges` with
 the following commands:
@@ -331,7 +331,7 @@ have modified these files but have not yet recorded them on our `mychanges`
 branch, and risk losing them when we upgrade. The more detailed output of the
 `git diff` command is helpful, to see exactly what has changed in each file.
 
-#### 9. Recompile user applications
+### 9. Recompile user applications
 
 Recall that for source code changes to take effect in any EGSnrc application,
 we must recompile it, either by running the command
@@ -344,9 +344,9 @@ again, or it by entering the application directory inside `egs_home/` and
 issuing the `make` command. *Note also that changes into a few files within
 the repository may require to run the EGSnrc configuration step again.*
 
-#### 10. Repeat as needed for additional modifications
+### 10. Repeat as needed for additional modifications
 
-We can continue to commit additional modifications as we go (repease steps 7 to
+We can continue to commit additional modifications as we go (repeat steps 7 to
 9). In fact it is preferable to create many small commits, by using `git add
 -u` and `git commit` often, so that each commit relates to a single change,
 conceptually (though possibly involving many files). For example, after a few
@@ -354,7 +354,7 @@ more local modifications our tree of commits might look something like this:
 
 ![more commits on mychanges branch](images/egs-upgrade-04.png)
 
-### Listing all local modifications
+## Listing all local modifications
 
 After configuring EGSnrc and adding local files and modifications to a new
 branch, as described above, git can provide a detailed account of all
@@ -435,7 +435,7 @@ published simulation work, such local modifications
 [should be reported](https://github.com/nrc-cnrc/EGSnrc/wiki/Citing-EGSnrc#citing-egsnrc-with-code-modifications)
 to allow anyone to rebuild the state of the software used for the publication.
 
-### Upgrading EGSnrc
+## Upgrading EGSnrc
 
 Imagine that we have installed EGSnrc using the foregoing method, and that now
 we want to upgrade our version. This is where the extra work during the
@@ -445,7 +445,7 @@ EGSnrc software *while preserving our local changes.* Here is how this is done.
 But first, we make a backup copy of our current `EGSnrc/` for peace of mind, in
 case something goes wrong during the upgrade.
 
-#### 1. Pull in the new version
+### 1. Pull in the new version
 
 We checkout the `master` branch (or whichever branch on which we based our
 initial installation), and pull the new version from the EGSnrc repository:
@@ -462,7 +462,7 @@ committed in the repository for the new release):
 ![mychanges branch](images/egs-upgrade-05.png)
 
 
-#### 2. Merge new version into `myegsnrc` branch
+### 2. Merge new version into `myegsnrc` branch
 
 We checkout the `myegsnrc` branch, the pristine reference to our previously
 configured version, and merge the new version:
@@ -478,14 +478,14 @@ configuration files with the updated files from the master branch, through a
 
 ![mychanges branch](images/egs-upgrade-06.png)
 
-#### 3. Reconfigure EGSnrc
+### 3. Reconfigure EGSnrc
 
-We [configure EGSnrc](#Configure-EGSnrc) as we did during the initial
-installation, using new commit hash of the updated master branch as the
-configuration name, and again **skipping the compilation of user applications**
-at this stage.
+We [configure EGSnrc as in the initial installation](#3-configure-EGSnrc),
+using the new commit hash of the updated master branch as the configuration
+name, and again **skipping the compilation of user applications** at this
+stage.
 
-#### 4. Commit the configuration
+### 4. Commit the configuration
 
 We commit the new configuration to our `myegsnrc` branch, to bring our pristine
 configuration reference up to date with the new version:
@@ -496,18 +496,18 @@ configuration reference up to date with the new version:
 > git commit -m "Update configuration and egs_home for 2022 release"
 ```
 
-Our pristine reference `myegsnrc` moved ahead by one commit. It now comprises
-the new configuration files from inside `HEN_HOUSE/specs/` and the updated
-application source code under `egs_home/`:
+Our `myegsnrc` branch moved ahead by one commit. It now comprises the new
+configuration files from inside `HEN_HOUSE/specs/` and the updated application
+source code under `egs_home/`:
 
 ![mychanges branch](images/egs-upgrade-07.png)
 
-#### Merge new version into `mychanges` branch
+### Merge new version into `mychanges` branch
 
-Finally, we merge the updated EGSnrc files into our local branch `mychanges`
-which tracks all our local modifications. The whole point of this entire
-process is that `git merge` is able, most of the time, to automatically insert
-the changes from the official release *while preserving our local changes.*
+Finally, we merge the updated EGSnrc files into the `mychanges` branch which
+tracks all our local modifications. The whole point of this entire process is
+that `git merge` is able, most of the time, to automatically insert the changes
+from the official release *while preserving our local changes.*
 
 ```bash
 > git checkout mychanges
@@ -519,16 +519,15 @@ the changes from the official release *while preserving our local changes.*
 
 Occasionally, git might pause to report a *merge conflict.* This usually means
 that some of our local edits affect the same lines in the same files as those
-updated in the new release. We pay attention to such conflicts, as they may
-signal that our local changes are no longer consistent with the new version of
-EGSnrc.
+updated in the new release. Pay attention to such conflicts, as they may signal
+that our local changes are no longer consistent with the new version of EGSnrc.
 
-We can resolve conflicts in a number of ways. We could use `git status` to see
-what the conflicts are, then `git merge --abort` to cancel the merge, fix the
-issue before attempting the merge again. If we are more familiar with git
-conflicts, we could edit the files in question and continue the merge
-operation. See "Basic Merge Conflicts" in the [Basic Branching and
-Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+We can resolve conflicts in a number of ways. We could use `git status` to list
+conflicts, then `git merge --abort` to cancel the merge, fix the issue before
+attempting the merge again. If we are more familiar with git conflicts, we
+could edit the files in question and continue the merge operation. See "Basic
+Merge Conflicts" in the
+[Basic Branching and Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 section of the [git book](https://git-scm.com/book/en/v2).
 
 When the merge is complete, our personal copy of EGSnrc has been updated to the
@@ -540,7 +539,7 @@ remind ourselves what they are, with the `git diff` command:
 (...)
 ```
 
-#### 6. Compile user applications
+### 6. Compile user applications
 
 Since we have skipped compiling EGSnrc applications in `egs_home/` during the
 configuration step, we compile them now, with the following command:
@@ -554,7 +553,7 @@ during the configuration, and then select the option to compile all or only
 some of the user applications (we can always compile additional ones later by
 entering the application directory, and issuing the `make` command).
 
-#### 7. Commit further local modifications
+### 7. Commit further local modifications
 
 At this point, our EGSnrc installation is updated, and we can continue to add
 and commit local changes until the next upgrade, as described in the
