@@ -19,7 +19,7 @@ To install on directly on your computer, read the installation instructions spec
 - [Install EGSnrc on macOS](Install-EGSnrc-on-macOS)
 - [Install EGSnrc on Windows](install-EGSnrc-on-windows)
 
-## Upgrading EGSnrc
+### Upgrading EGSnrc
 
 If you plan on **upgrading** your EGSnrc installation regularly to new releases (yearly), consider the [Upgrading instructions](https://github.com/nrc-cnrc/EGSnrc/wiki/Upgrading-EGSnrc) which propose a few additional steps in the installation
 procedure to manage upgrades more easily with the `git` version control software.
