@@ -317,7 +317,7 @@ To ensure your local changes are not overwritten in an upgrade, commit your
 local edits on the current branch `mychanges` with the following commands:
 
 ```bash
-> git add -u                                            # add all updated files to the next commit
+> git add --update                                      # add all updated files to the next commit
 > git commit -m "Modify EGSnrc code for my purposes"    # record the changes in the repository (with given message)
 ```
 
@@ -344,7 +344,7 @@ step again.*
 
 Now you may continue to commit additional modifications as you go (repeat steps
 7 to 9). In fact it is preferable to create many small commits, by using `git
-add -u` and `git commit` often, so that each commit relates to a single change,
+add --update` and `git commit` often, so that each commit relates to a single change,
 conceptually (though possibly involving many files). For example, after a few
 more local modifications your tree of commits might look something like this:
 
