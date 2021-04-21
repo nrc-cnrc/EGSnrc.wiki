@@ -125,8 +125,8 @@ repository. For example, let's visualize the `master` branch tip as a node:
 
 ![main branch](images/egs-upgrade-01.png)
 
-(It is possible to see this node graph in text format in the terminal with the
-`git log --graph` command).
+It is possible to see this node graph in text format in the terminal with the
+`git log --graph` command.
 
 ### 2. Create a local branch
 
