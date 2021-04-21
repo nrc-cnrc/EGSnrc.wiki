@@ -1,3 +1,5 @@
+[[Home]]
+
 ### **Introduction**
 * [[What is EGSnrc? | What is EGSnrc ]]
 * [Documentation](https://nrc-cnrc.github.io/EGSnrc/)
@@ -20,15 +22,15 @@
 ### **Developers**
 * [[Coding style]]
 * [[Commit messages|Git commit messages]]
-* [[Merge in develop|Merge branches into develop]]
-* [[Update PR branch|Update pull request branch on external EGSnrc fork]]
-* [[Automated configuration|Run automated EGSnrc configuration]]
-* [[Update web page|Update the EGSnrc web page]]
-* [[GUIs on Linux|Build GUIs on Linux]]
-* [[GUIs on macOS|Build GUIs on macOS]]
-* [[GUIs static Linux|Build static GUIs on Linux]]
-* [[GUIs static macOS|Build static GUIs on macOS]]
-* [[Compile manuals|Compile documentation manuals]]
+* [[Merge in develop|Merging branches into develop]]
+* [[Update PR branch|Updating pull request branch on external EGSnrc fork]]
+* [[Automated configuration|Automating EGSnrc configuration]]
+* [[Update web page|Updating the EGSnrc web page]]
+* [[GUIs on Linux|Building GUIs on Linux]]
+* [[GUIs on macOS|Building GUIs on macOS]]
+* [[GUIs static Linux|Building static GUIs on Linux]]
+* [[GUIs static macOS|Building static GUIs on macOS]]
+* [[Compile manuals|Compiling documentation manuals]]
 * [[Add contributors|Add contributors and check them with git blame]]
 
 ### **Git**
