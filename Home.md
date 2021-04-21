@@ -22,7 +22,7 @@
 ### **Developers**
 * [[Coding style]]
 * [[Git commit messages]]
-* [[Merge branches into develop]]
+* [[Merging pull requests]]
 * [[Run automated EGSnrc configuration]]
 * [[Update the EGSnrc web page]]
 * [[Build GUIs on Linux]]
