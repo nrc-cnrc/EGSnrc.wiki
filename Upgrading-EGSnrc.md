@@ -128,12 +128,6 @@ repository. For example, let's visualize the `master` branch tip as a node:
 (It is possible to see this node graph in text format in the terminal with the
 `git log --graph` command).
 
-If you wanted to work off the `develop` branch instead (which is updated between
-official releases and is considered *unstable*), you could issue the command
-`git checkout develop` at this point to move to that branch (or any other
-branch for that matter). *Note that for published work we strongly recommend
-using an official release on the `master` branch.*
-
 ### 2. Create a local branch
 
 Now create a new branch, let's call it `myegsnrc`, to preserve your local
