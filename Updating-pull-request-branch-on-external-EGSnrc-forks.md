@@ -17,7 +17,8 @@ Add commits on top of the branch, at least temporarily, then seek the PR author 
 To set things concretely, let's look at PR [#630](https://github.com/nrc-cnrc/EGSnrc/pull/630), where user `@ellieb` is asking EGSnrc to pull changes from `ellieb:feature-dose-viewer`, a dedicated branch for this PR on the [EGSnrc fork under her account](https://github.com/ellieb/EGSnrc/tree/feature-dose-viewer).
 
 In this case the EGSnrc maintainers may push to **@ellieb**'s branch with the following commands, in a local EGSnrc clone:
-```
+
+```bash
 git remote add ellie git@github.com:ellieb/EGSnrc.git   # add a remote, here called "ellie", pointing to the the ellieb fork
 git fetch ellie                                         # fetch the ellie/* branches (confirm with git branch -avv)
 git checkout --track ellie/feature-dose-viewer          # checkout the PR branch, named feature-dose-viewer in this case
