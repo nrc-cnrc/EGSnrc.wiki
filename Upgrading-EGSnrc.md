@@ -274,7 +274,7 @@ HEN_HOUSE/scripts/finalize_egs_foruser
 
 Double-check that the target `egs_home/` location is the one you created during
 the configuration step, and then select the option to compile all or only some
-of the user applications. You can also always compile any user applications, as
+of the user applications. You can also always compile any user application, as
 needed, or later on, by simply issuing the `make` command in the application 
 directory, inside `egs_home/`.
 
@@ -564,7 +564,7 @@ $HEN_HOUSE/scripts/finalize_egs_foruser
 
 Double-check that the target `egs_home/` location is the one you created during
 the configuration step, and then select the option to compile all or only some
-of the user applications. You can also always compile any user applications, as
+of the user applications. You can also always compile any user application, as
 needed, or later on, by simply issuing the `make` command in the application 
 directory, inside `egs_home/`.
 
