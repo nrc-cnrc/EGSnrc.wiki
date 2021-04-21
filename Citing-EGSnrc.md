@@ -13,7 +13,7 @@ release of EGSnrc. The identifier
 the address [github.com/nrc-cnrc/EGSnrc/](), but it is preferable to cite the
 perennial doi, in case the repository is moved to another location in the
 future. Consider also citing the [EGSnrc scientific papers](#EGSnrc-papers)
-that are relevant to the components and features you are using.
+that are relevant to your work.
 
 ## Citing a specific version
 
