@@ -22,7 +22,7 @@
 ### **Developers**
 * [[Coding style]]
 * [[Commit messages|Git commit messages]]
-* [[Merge in develop|Merging branches into develop]]
+* [[Merge pull requests|Merging pull requests]]
 * [[Update PR branch|Updating pull request branch on external EGSnrc forks]]
 * [[Automated configuration|Automating the EGSnrc configuration]]
 * [[Update web page|Updating the EGSnrc web page]]
