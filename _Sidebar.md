@@ -23,24 +23,23 @@
 * [[Coding style]]
 * [[Commit messages|Git commit messages]]
 * [[Merge in develop|Merging branches into develop]]
-* [[Update PR branch|Updating pull request branch on external EGSnrc fork]]
-* [[Automated configuration|Automating EGSnrc configuration]]
+* [[Update PR branch|Updating pull request branch on external EGSnrc forks]]
+* [[Automated configuration|Automating the EGSnrc configuration]]
 * [[Update web page|Updating the EGSnrc web page]]
 * [[GUIs on Linux|Building GUIs on Linux]]
 * [[GUIs on macOS|Building GUIs on macOS]]
 * [[GUIs static Linux|Building static GUIs on Linux]]
 * [[GUIs static macOS|Building static GUIs on macOS]]
 * [[Compile manuals|Compiling documentation manuals]]
-* [[Add contributors|Add contributors and check them with git blame]]
+* [[Add contributors|Adding contributors and verifying with git blame]]
 
 ### **Git**
-* [[Learn git]]
+* [[Learning git]]
 * [[Tips and tricks]]
 * [[Branches]]
 * [[Remotes]]
 
 ### **Github**
 * [Checkout PR locally](https://help.github.com/articles/checking-out-pull-requests-locally/)
-* [Squash and Merge PRs](https://github.com/blog/2141-squash-your-commits)
 * [Rebase PRs](https://github.com/blog/2243-rebase-and-merge-pull-requests)
 
