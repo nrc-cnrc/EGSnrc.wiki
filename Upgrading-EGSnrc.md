@@ -335,15 +335,10 @@ has changed in each file.
 ### 9. Recompile user applications
 
 Recall that for source code changes to take effect in any EGSnrc application,
-you must recompile it, either by running the command
-
-```bash
-$HEN_HOUSE/scripts/finalize_egs_foruser
-```
-
-again, or by entering the target application directory inside `egs_home/` and
-issuing the `make` command. *Note also that changes into a few files within the
-repository may require to run the EGSnrc configuration step again.*
+you must recompile it, by entering the target application directory inside 
+`egs_home/` and issuing the `make` command. *Note also that changes into a 
+few files within the repository may require to run the EGSnrc configuration
+step again.*
 
 ### 10. Repeat as needed for additional modifications
 
