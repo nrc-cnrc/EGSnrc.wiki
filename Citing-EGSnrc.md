@@ -1,7 +1,7 @@
 Please cite the EGSnrc software using its Digital Object Identifier (doi):
 
 ```
-I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
+Kawrakow I, Rogers DWO, Mainegra-Hing E, Tessier F, Townson RW, Walters BRB.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
 doi:10.4224/40001303 (2000).
 ```
@@ -24,7 +24,7 @@ specific version used, specified with the yearly
 date remains the original release year 2000):
 
 ```
-I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
+Kawrakow I, Rogers DWO, Mainegra-Hing E, Tessier F, Townson RW, Walters BRB.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
 doi:10.4224/40001303 [release v2021] (2000).
 ```
@@ -38,7 +38,7 @@ perhaps your work relates to a feature that is still in development
 least 7 characters), for example:
 
 ```
-I Kawrakow, DWO Rogers, E Mainegra-Hing, F Tessier, RW Townson, BRB Walters.
+Kawrakow I, Rogers DWO, Mainegra-Hing E, Tessier F, Townson RW, Walters BRB.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
 doi:10.4224/40001303 [commit 7b99451] (2000).
 ```
