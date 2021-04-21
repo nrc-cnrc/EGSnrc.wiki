@@ -355,7 +355,9 @@ more local modifications your tree of commits might look something like this:
 After configuring EGSnrc and adding local files and modifications to a new
 branch, as described above, git can provide a detailed account of all
 modifications *compared to your pristine configuration* preserved on the
-`myegsnrc` branch:
+`myegsnrc` branch. For the sake of illustration again, suppose you change
+the core source code file HEN_HOUSE/src/egsnrc.mortran, and the sources 
+of the dosxyznrc and egs_chamber applications under egs_home/. Then:
 
 ```bash
 > git log --stat myegsnrc..mychanges        # note the double dot
