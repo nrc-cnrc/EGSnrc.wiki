@@ -16,7 +16,7 @@
 
 ### **Documentation**
 
-* [Getting started](https://nrc-cnrc.github.io/EGSnrc/doc/getting-started.pdf) with guided tutorials
+* [Getting started](https://nrc-cnrc.github.io/EGSnrc/doc/getting-started.pdf)
 * [User manuals](https://nrc-cnrc.github.io/EGSnrc/)
 
 ### **External Resources**
