@@ -12,8 +12,8 @@ release of EGSnrc. The identifier
 [doi:10.4224/40001303](https://doi.org/10.4224/40001303) currently resolves to
 the address [github.com/nrc-cnrc/EGSnrc/](), but it is preferable to cite the
 perennial doi, in case the repository is moved to another location in the
-future. Consider also citing the [relevant scientific papers](#EGSnrc-papers)
-pertaining to the components and features of EGSnrc to which you are referring.
+future. Consider also citing the [EGSnrc scientific papers](#EGSnrc-papers)
+that are relevant to the components and features you are using.
 
 ## Citing a specific version
 
