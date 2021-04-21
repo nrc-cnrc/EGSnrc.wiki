@@ -266,16 +266,17 @@ are just the initials of the person who created the commit).
 ### 5. Compile user applications
 
 Since you have skipped compiling EGSnrc applications in `egs_home/` during the
-configuration step, you must compile them now, with the following command:
+configuration step, you must compile them now, by running the following script:
 
 ```bash
-$HEN_HOUSE/scripts/finalize_egs_foruser
+HEN_HOUSE/scripts/finalize_egs_foruser
 ```
 
 Double-check that the target `egs_home/` location is the one you created during
 the configuration step, and then select the option to compile all or only some
-of the user applications (you can always compile additional ones later by
-entering the application directory, and issuing the `make` command).
+of the user applications. You can also always compile any user applications, as
+needed, or later on, by simply issuing the `make` command in the application 
+directory, inside `egs_home/`.
 
 ### 6. Create a branch to track local modifications
 
@@ -563,8 +564,9 @@ $HEN_HOUSE/scripts/finalize_egs_foruser
 
 Double-check that the target `egs_home/` location is the one you created during
 the configuration step, and then select the option to compile all or only some
-of the user applications (you can always compile additional ones later by
-entering the application directory, and issuing the `make` command).
+of the user applications. You can also always compile any user applications, as
+needed, or later on, by simply issuing the `make` command in the application 
+directory, inside `egs_home/`.
 
 ### 7. Commit further local modifications
 
