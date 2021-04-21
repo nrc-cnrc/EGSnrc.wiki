@@ -15,6 +15,8 @@
 * [[Install on macOS|Install EGSnrc on macOS]]
 * [[Install on Windows|Install EGSnrc on Windows]]
 
+### **[Documentation](https://nrc-cnrc.github.io/EGSnrc/)**
+
 ### **External Resources**
 * [[ESTAR density corrections|Generating density effect correction files with ESTAR]]
 * [[Visualizing or parsing 3ddose files|Visualizing or parsing 3ddose files]]
