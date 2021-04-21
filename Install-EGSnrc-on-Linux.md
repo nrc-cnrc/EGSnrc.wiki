@@ -66,8 +66,7 @@ Compiling the Qt GUIs is not normally required - precompiled versions are provid
 
 #### Job scheduler
 
-You don't need a job scheduler to run EGSnrc simulations. A job scheduler simplifies the queuing, managing and monitoring of parallel calculations on a many-core system. Examples of popular schedulers are: OpenPBS, Torque, Slurm, Grid Engine, Moab. EGSnrc is compatible with any scheduling software. We provide the script `$HEN_HOUSE/scripts/run_user_code_batch` to facilitate job submission out-of-the-box on OpenPBS and Torque schedulers.
-
+You don't need a job scheduler to run EGSnrc simulations. A job scheduler simplifies the queuing, managing and monitoring of parallel calculations on a many-core system. Examples of popular schedulers are: OpenPBS, Torque, Slurm, Grid Engine, Moab. EGSnrc is compatible with any scheduling software. We provide the script `$HEN_HOUSE/scripts/bin/egs-parallel` to facilitate job submission out-of-the-box on OpenPBS and Torque schedulers, as well as on multi-core machines.
 
 ## 2. Download EGSnrc
 
@@ -81,6 +80,9 @@ Make sure to install EGSnrc in a short path (e.g. /home/you/EGSnrc), because the
 2. Check that git is available on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location` (note that cloning the repository with create a new directory `EGSnrc` in your current directory)
 4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git` (this will create a directory `EGSnrc` in the current directory)
+
+If you plan to **upgrade** your EGSnrc installation regularly to a new release, consider the [Upgrade instructions](https://github.com/nrc-cnrc/EGSnrc/wiki/Upgrading-EGSnrc) which propose a few additional steps in the installation
+procedure to manage upgrades more easily with the `git` version control software.
 
 #### Option 2: Download a zipped archive
 
