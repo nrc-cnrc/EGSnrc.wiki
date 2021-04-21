@@ -121,8 +121,8 @@ stable version of the software, updated for every new official release.
 
 Visually, a git branch is often represented as the **label** of a node in a
 tree of *commits*, where a commit corresponds to a change in the software
-repository. For example, let's visualize the `master` branch tip as a node (the command
-`git log --graph` shows this node graph in text format in the terminal):
+repository. For example, let's visualize the `master` branch tip as a node (the
+`git log --graph` command shows the node graph in text format in the terminal):
 
 ![main branch](images/egs-upgrade-01.png)
 
