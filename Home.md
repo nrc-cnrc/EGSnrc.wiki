@@ -9,10 +9,11 @@
 
 ### **Installation**
 * [[Overview|Installation overview]]
-* [[Install on VirtualBox|Install EGSnrc on VirtualBox]]
-* [[Install on Linux|Install EGSnrc on Linux]]
-* [[Install on macOS|Install EGSnrc on macOS]]
-* [[Install on Windows|Install EGSnrc on Windows]]
+* [[Installing on VirtualBox|Install EGSnrc on VirtualBox]]
+* [[Installing on Linux|Install EGSnrc on Linux]]
+* [[Installing on macOS|Install EGSnrc on macOS]]
+* [[Installing on Windows|Install EGSnrc on Windows]]
+* [[Upgrading EGSnrc]]
 
 ### **External Resources**
 * [[Generating density effect correction files with ESTAR]]
