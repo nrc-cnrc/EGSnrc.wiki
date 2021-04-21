@@ -4,19 +4,15 @@ Preparing to merge a feature branch into develop involves the following steps:
 
 1. Open a pull request to merge a feature branch into the develop branch.
 2. Request reviews and wait for approvals.
-3. Force-push any required changes to the feature branch (updating the pull request).
-   ```bash
-   git push --force-with-lease
-   ```
-4. Checkout the feature branch locally.
+3. Checkout the feature branch locally.
    ```bash
    git checkout feature-branch
    ```
-5. Rebase on the tip of develop; do not use the "Update branch" button, because this adds a useless merge commit:
+4. Rebase on the tip of develop; do not use the "Update branch" button, because this adds a useless merge commit:
    ```
    git rebase origin/develop
    ```
-6. Check that contributor names are added in the header of each modified file, e.g., using the following command:
+5. Check that contributor names are added in the header of each modified file, e.g., using the following command:
    ```bash
    for f in $(git diff origin/develop --name-only); do 
        echo; 
@@ -25,21 +21,21 @@ Preparing to merge a feature branch into develop involves the following steps:
        awk '/^...Contributors/,/^("|#)\s*("|)$/' $f; 
    done
    ````
-7. Check that no end-of-line white space was inserted; [grep them](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style#end-of-line-whitespace), or else git highlights them in the diff output:
+6. Check that no end-of-line white space was inserted; [grep them](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style#end-of-line-whitespace), or else git highlights them in the diff output:
    ```bash
    git diff origin/develop
    ```
-8. Check the C++ [coding style](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style), and run `astyle` if needed.
-9. Check [commit message style](https://github.com/nrc-cnrc/EGSnrc/wiki/Git-commit-messages) and spelling. 
-10. Reorder, reword, squash, delete, add or edit commits as needed:
+7. Check the C++ [coding style](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style), and run `astyle` if needed.
+8. Check [commit message style](https://github.com/nrc-cnrc/EGSnrc/wiki/Git-commit-messages) and spelling. 
+9. Reorder, reword, squash, delete, add or edit commits as needed:
     ```bash
     git rebase -i origin/develop
     ```
-11. Force-push feature branch and explain changes in the pull request conversation.
+10. Force-push feature branch and explain changes in the pull request conversation.
     ```bash
     git push --force-with-lease
     ```
-12. Wait for continuous integration (Travis-CI) check.
+11. Wait for continuous integration (Travis-CI) check.
 
 At this point the branch is ready for merging into develop. On github, there are three options in the merge button menu:
 
