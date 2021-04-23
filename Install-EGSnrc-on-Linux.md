@@ -29,6 +29,8 @@ gcc --version               # should report your C compiler version
 g++ --version               # should report your C++ compiler version
 ```
 
+Note that by default, some parts of EGSnrc require a compiler able to compile Standard C++11 (g++ option `-std=c++11`), and will soon require C++14 (g++ option `-std=c++14`). If you have an older compiler that does not recognized these options, please adjust or remove them from the list of proposed flags during the EGSnrc configuration.
+
 #### GNU make
 
 EGSnrc relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation (also called `gmake` on some systems). To check that `make` invokes GNU make on your system, open a terminal shell and issue the following command:
