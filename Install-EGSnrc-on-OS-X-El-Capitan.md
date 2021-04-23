@@ -42,6 +42,8 @@ g++ --version               # should report your C++ compiler version
 make --version              # should report "GNU Make" on first line
 ```
 
+Note that by default, some parts of EGSnrc require a compiler that supports standard C++11 (g++ option `-std=c++11`), and will soon require C++14 (g++ option `-std=c++14`). If you have an older compiler that does not recognized these options, please adjust or remove them from the list of proposed flags during the EGSnrc configuration.
+
 #### Tcl/Tk
 
 While Tcl/Tk is not essential to run EGSnrc simulations, it proves useful if you want to use EGSnrc graphical user interfaces. Conveniently, Tcl/Tk is included in macOS, which you can confirm with the following command in the Terminal application:
