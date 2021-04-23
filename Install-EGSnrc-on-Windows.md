@@ -28,6 +28,8 @@ gcc -v                    # should report your C compiler version
 g++ -v                    # should report your C++ compiler version
 ```
 
+Note that by default, some parts of EGSnrc require a compiler that supports standard C++11 (g++ option `-std=c++11`), and will soon require C++14 (g++ option `-std=c++14`). If you have an older compiler that does not recognize this option, please adjust or remove it from the list of proposed flags during the EGSnrc configuration.
+
 ##### Obtaining and setting up the GNU compilers
 
 *NOTE: **Currently the latest version of MinGW (8.1.0) is not compatible!** In the MinGW installer, select version 6.3.0, build revision 1. If you change compiler versions after installing EGSnrc, it is recommended that you remove (or rename) your existing EGSnrc directory and do a completely fresh installation.*
