@@ -39,7 +39,7 @@ g++ --version               # should report your C++ compiler version
 make --version              # should report "GNU Make" on first line
 ```
 
-Note that by default, some parts of EGSnrc require a compiler that supports standard C++11 (g++ option `-std=c++11`), and will soon require C++14 (g++ option `-std=c++14`). If you have an older compiler that does not recognized these options, please adjust or remove them from the list of proposed flags during the EGSnrc configuration.
+Note that by default, some parts of EGSnrc require a compiler that supports standard C++11 (g++ option `-std=c++11`), and will soon require C++14 (g++ option `-std=c++14`). If you have an older compiler that does not recognize this option, please adjust or remove it from the list of proposed flags during the EGSnrc configuration.
 
 #### Tcl/Tk
 
