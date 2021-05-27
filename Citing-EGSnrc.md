@@ -247,9 +247,11 @@ Rogers DWO, Faddegon BA, Ding GX, MA CM, We J, TR Mackie. [BEAM: a Monte Carlo c
 
 Walters BRB, Kawrakow I, Rogers DWO. [History by history statistical estimators in the BEAM code system](https://doi.org/10.1118/1.1517611). *Medical Physics* **29**, 2745&#8211;2752 (2002).
 
+Heath E, Seuntjens J. [Development and validation of a BEAMnrc component module for accurate Monte Carlo modelling of the Varian dynamic Millennium multileaf collimator](https://doi.org/10.1088/0031-9155/48/24/004). *Physics in Medicine & Biology* **48**, 4045&#8211;4064 (2004).
+
 Kawrakow I, Rogers DWO, Walters BRB. [Large efficiency improvements in BEAMnrc using directional bremsstrahlung splitting: directional bremsstrahlung splitting](https://doi.org/10.1118/1.1788912). *Medical Physics* **31**, 2883&#8211;2898 (2004).
 
-Heath E, Seuntjens J. [Development and validation of a BEAMnrc component module for accurate Monte Carlo modelling of the Varian dynamic Millennium multileaf collimator](https://doi.org/10.1088/0031-9155/48/24/004). *Physics in Medicine & Biology* **48**, 4045&#8211;4064 (2004).
+Mainegra-Hing E, Kawrakow I. [Efficient x-ray tube simulations](https://doi.org/10.1118/1.2219331). *Medical Physics* **33**, 2683&#8211;2690 (2006).
 
 Ali ESM, Rogers DWO. [Efficiency improvements of x-ray simulations in EGSnrc user-codes using bremsstrahlung cross-section enhancement (BCSE)](https://doi.org/10.1118/1.2736778). *Medical Physics* **34**, 2143&#8211;2154 (2007).
 
