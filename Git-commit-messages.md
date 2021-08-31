@@ -12,10 +12,10 @@ Listed below are a few recommendations to ensure commit messages in the EGSnrc r
 10. Justify the body of the message to a width of 72 characters
 11. Favour an imperative mood (e.g., "Add new feature x" instead of "Added feature x")
 
-#### Acknowledgements
- 
+### Acknowledgements
+
 When the commit follows from someone else's report, suggestion or comment (which was not submitted via an issue or pull request), acknowledge the source in parenthesis at the end of the message, as in "(Error reported by John Smith)". Do not use the term "contributed by", which is reserved for people who modified the code.
 
-#### Corrections
- 
+### Corrections
+
 If you notice any problem in your latest commit, such as a typo or a file added by mistake, fix it immediately using `git commit --amend`. This only works for the most recent commit, and only until it is pushed upstream to the origin of your local branch.

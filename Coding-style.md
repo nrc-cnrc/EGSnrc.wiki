@@ -1,6 +1,6 @@
 Programmers all have their preference when it comes to coding style: indentation levels, where to put delimiters, how to align code blocks, white space usage, etc. However, in a collaborative environment, a style standard prevents polluting the commit history with ongoing format changes that are irrelevant to the logic of the code.
 
-#### C++
+### C++
 
 The most important style aspects to adhere to when editing EGSnrc C++ files are:
 
@@ -43,7 +43,7 @@ Note that by default astyle also removes trailing end-of-line whitespace. The 80
 
 This default style is not always ideal, e.g., it adds braces and line returns to all conditionals, which can make consecutive `if` one-liners more difficult to understand. In such cases you may elect to [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting) for code sections that become *less* readable after processing through `astyle`.
 
-#### End-of-line whitespace
+### End-of-line whitespace
 
 You should set your editor to remove end-of-line (EOL) whitespace upon saving, to prevent polluting the file history with irrelevant changes. All EOL whitespace was removed from the EGSnrc repository in pull request [#237](https://github.com/nrc-cnrc/EGSnrc/pull/237). To list which files contain EOL whitespace in a directory, use:
 ```bash
@@ -52,9 +52,9 @@ grep -ERl -I '\s+$' .
 To remove EOL whitespace in all files in a directory, use:
 ```bash
 # bash shell
-for f in $(grep -ERl -I '\s+$' .); do 
+for f in $(grep -ERl -I '\s+$' .); do
     echo $f;
-    sed -i -e's/[[:space:]]*$//' $f; 
+    sed -i -e's/[[:space:]]*$//' $f;
 done
 ```
 ```fish

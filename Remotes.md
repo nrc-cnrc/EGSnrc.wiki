@@ -1,4 +1,4 @@
-#### Checkout a remote branch
+### Checkout a remote branch
 
 When working with other developers, it proves useful from time to time to checkout a copy of a remote collaborator's branch, say to view changes or test a new feature implemented on that branch. Say your collaborator Alice works on a common file system, has login name `alice` and her EGSnrc repository is `~alice/EGSnrc`. To checkout a local copy of her `newfeature` branch in your EGSnrc repository, follow these steps:
 
