@@ -32,7 +32,7 @@ Note that by default, some parts of EGSnrc require a compiler that supports stan
 
 #### Obtaining and setting up the GNU compilers
 
-*NOTE: **Currently the latest version of MinGW (8.1.0) is not compatible!** In the MinGW installer, select version 6.3.0, build revision 1. If you change compiler versions after installing EGSnrc, it is recommended that you remove (or rename) your existing EGSnrc directory and do a completely fresh installation.*
+*NOTE: **Currently the latest version of MinGW (8.1.0) is not compatible!** In the MinGW installer, select version 7.x. If you change compiler versions after installing EGSnrc, it is recommended that you remove (or rename) your existing EGSnrc directory and do a completely fresh installation.*
 
 SourceForge.net hosts binary executables of the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support), for [64 bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) and [32 bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture.
 
