@@ -11,7 +11,7 @@ It's worth noting that EGSnrc is distributed with several tools that can underst
 # External resources
 * [VICTORIA](http://web.uvic.ca/~bazalova/dose_viewer/) is a web-based dose viewer for visualizing and plotting dose, requiring no installation. The dose files never leave your computer, and are parsed in the browser. It can also load DICOM CT and dose files!
 * [3ddose-tools](https://physics.carleton.ca/clrp/3ddose_tools/3ddose-tools) can visualize isodose curves, produce plots, compare dose files, normalize results and more.
-* [Profeel](https://github.com/TPakar/Profeel) can be used for 1D, 2D and 3D data comparison, data processing and analytics. Supported datatypes: IBA Omnipro (ASCII export), PTW (.mcc), PTW software exports (ASCII), EGSnrc (.3ddose) and DicomRT (RD dose).
+* [Profeel](https://github.com/TPakar/Profeel) is an open source tool for 1D, 2D and 3D data comparison, data processing and analytics. Supported datatypes: IBA Omnipro (ASCII export), PTW (.mcc), PTW software exports (ASCII), EGSnrc (.3ddose) and DicomRT (RD dose).
   * https://www.sciencedirect.com/science/article/pii/S0169260721005319?via%3Dihub
 * [CERR](https://github.com/cerr/CERR) is a very large tool with many applications in radiological research, and supports 3ddose files.
 * [dose2msh](https://github.com/mxxo/dose2gmsh) can be used to convert 3ddose files into a mesh format.
