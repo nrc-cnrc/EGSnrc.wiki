@@ -2,24 +2,6 @@ If you wish to compile the Qt GUIs yourself, for example to make changes to egs_
 
 *Note that `qmake` uses its own compiler configuration, in `$QTDIR/mkspecs`*
 
-### Qt4 Instructions
-
-In the 2018 release of the `master` branch, the GUIs are compatible with Qt4.
-
-1. Install the Qt4 development tools (`libqt4-dev` or `libqt4-devel` package in many distributions).
-2. Define the `QTDIR` environment variable as the path to the Qt4 development directory on your system. For example, on CentOS issue the command `export QTDIR=/usr/lib64/qt4`. On Ubuntu issue `export QTDIR=/usr/share/qt4`.
-3. Go to `$HEN_HOUSE/egs++/view` and issue the `make clean; make` command. If compilers have changed, first issue `make realclean`.
-
-**To build all GUIs**
-
-4. Go to `$HEN_HOUSE/gui` and issue the `make clean; make` command to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the three subdirectories.
-
-**To build individual GUIs**
-
-4. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make realclean; make` command.
-5. Go to `$HEN_HOUSE/gui/egs_inprz` and issue the `make realclean; make` command.
-6. Go to `$HEN_HOUSE/gui/egs_configure` and issue the `make realclean; make` command.
-
 ### Qt5 Instructions
 
 In the current 2018 `develop` branch and future releases, the Qt GUIs are compatible with Qt5 (and Qt4).
@@ -41,3 +23,22 @@ In the current 2018 `develop` branch and future releases, the Qt GUIs are compat
 7. Go to `$HEN_HOUSE/gui/egs_inprz` and issue the `make realclean; make` command.
 8. Go to `$HEN_HOUSE/gui/egs_configure` and issue the `make realclean; make` command.
 9. If the compiler complains it cannot find the `zlib.h` file, install the package that provides this basic header. On Ubuntu, for example, issue the following command in a terminal: `sudo apt-get install zlib1g-dev`.
+
+### Qt4 Instructions
+
+In the 2018 release of the `master` branch, the GUIs are compatible with Qt4.
+
+1. Install the Qt4 development tools (`libqt4-dev` or `libqt4-devel` package in many distributions).
+2. Define the `QTDIR` environment variable as the path to the Qt4 development directory on your system. For example, on CentOS issue the command `export QTDIR=/usr/lib64/qt4`. On Ubuntu issue `export QTDIR=/usr/share/qt4`.
+3. Go to `$HEN_HOUSE/egs++/view` and issue the `make clean; make` command. If compilers have changed, first issue `make realclean`.
+
+**To build all GUIs**
+
+4. Go to `$HEN_HOUSE/gui` and issue the `make clean; make` command to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the three subdirectories.
+
+**To build individual GUIs**
+
+4. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make realclean; make` command.
+5. Go to `$HEN_HOUSE/gui/egs_inprz` and issue the `make realclean; make` command.
+6. Go to `$HEN_HOUSE/gui/egs_configure` and issue the `make realclean; make` command.
+
