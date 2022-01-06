@@ -75,7 +75,7 @@ The Terminal command to launch the native X11 version of Grace is `xmgrace`.
 
 ### Open Motif
 
-You don't need Open Motif to run EGSnrc simulations. However, to compile the `dosxyz_show` application (for visualizing voxelized phantoms and dose distributions), you need the Open Motif library development files. To install it, run the following command in the macOS Terminal:
+You don't need Open Motif to run EGSnrc simulations. However, to compile the `dosxyz_show` application (for visualizing voxelized phantoms and dose distributions), you need the Open Motif library development files. To install it via Homebrew, run the following command in the macOS Terminal:
 
 ```
 brew install openmotif
@@ -83,7 +83,7 @@ brew install openmotif
 
 ### Qt5 development tools
 
-Compiling the EGSnrc graphical user interfaces is necessary on macOS, since no pre-compiled version is provided. The EGSnrc GUIs require Qt version 5, which can be installed with the following command in the macOS Terminal:
+Compiling the EGSnrc graphical user interfaces is necessary on macOS, since no pre-compiled version is provided. The EGSnrc GUIs require Qt version 5, which can be installed via Homebrew with the following command in the macOS Terminal:
 
 ```
 brew install qt5
