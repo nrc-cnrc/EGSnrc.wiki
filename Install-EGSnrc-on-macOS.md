@@ -8,7 +8,7 @@ Installing EGSnrc on macOS involves 3 steps:
 
 ## 1. Install prerequisite software
 
-### Install Homebrew
+### Homebrew
 
 A easy and convenient way to install software on macOS is via the [Homebrew](https://brew.sh/) package manager. Install it by running the following command in the macOS Terminal: 
 
@@ -16,7 +16,9 @@ A easy and convenient way to install software on macOS is via the [Homebrew](htt
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)
 ```
 
-Before installing EGSnrc on macOS, ensure the software listed below is available on your system. By default, Fortran, C and C++ Compilers are not installed on macOS. The following instructions are valid for a pristine copy of macOS. If you already have development tools installed, Xcode for example, you should ensure that this installation procedure does not interfere with your existing software build chain. To use EGSnrc you need:
+### Prerequisites
+
+Before installing EGSnrc on macOS, ensure the software listed below is available on your system. By default, Fortran, C and C++ Compilers are not installed on macOS. The following instructions are valid for a pristine copy of macOS. To use EGSnrc you need:
 
 1. a Fortran compiler (preferably `gfortran`)
 2. a C compiler (preferably `gcc`)
@@ -28,7 +30,7 @@ Before installing EGSnrc on macOS, ensure the software listed below is available
 
 ### Compilers and GNU make utility
 
-You may use any working Fortran, C and C++ compilers on your system. We develop and use EGSnrc with the GNU compilers `gfortran`, `gcc` and `g++`, so these are recommended. If you use other compilers, you might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. EGSnrc also relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation.
+You may use any working Fortran, C and C++ compilers on your system. We develop and use EGSnrc with the [GNU compiler collection](https://gcc.gnu.org/) which includes `gfortran`, `gcc` and `g++`, so these tools are recommended. If you use other compilers, you might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. EGSnrc also relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation.
 
 Open the Terminal application in OS X and issue the following command to install `gcc`, `g++`, `gfortran` and the GNU `make` utlity:
 ```
