@@ -84,7 +84,7 @@ brew install openmotif
 
 ### Qt GUIs
 
-Compiling the Qt GUIs is necessary on macOS, since no pre-compiled version is provided. The EGSnrc GUIs require Qt version 5, which can be installed with the following command in the macOS Terminal:
+Compiling the EGSnrc graphical user interfaces is necessary on macOS, since no pre-compiled version is provided. The EGSnrc GUIs require Qt version 5, which can be installed with the following command in the macOS Terminal:
 
 ```
 brew install qt5
