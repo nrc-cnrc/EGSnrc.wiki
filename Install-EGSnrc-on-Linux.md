@@ -83,7 +83,7 @@ Make sure to install EGSnrc in a short path (e.g. /home/you/EGSnrc), because the
 3. Change directory to the desired install location: `cd path/to/your/install/location` (note that cloning the repository with create a new directory `EGSnrc` in your current directory)
 4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git` (this will create a directory `EGSnrc` in the current directory)
 
-Consider the [Upgrading instructions](https://github.com/nrc-cnrc/EGSnrc/wiki/Upgrading-EGSnrc) which propose a few additional steps in the installation procedure to manage upgrades more easily with the `git` version control software, and to faciliate [citing your local code modifications](https://github.com/nrc-cnrc/EGSnrc/wiki/Citing-EGSnrc#citing-egsnrc-with-code-modifications) unequivocally.
+Consider the [Upgrading instructions](https://github.com/nrc-cnrc/EGSnrc/wiki/Upgrading-EGSnrc) which propose a few additional steps in the installation procedure to manage upgrades more easily with the `git` version control software, and to facilitate [citing your local code modifications](https://github.com/nrc-cnrc/EGSnrc/wiki/Citing-EGSnrc#citing-egsnrc-with-code-modifications) unequivocally.
 
 ### Option 2: Download a zipped archive
 
