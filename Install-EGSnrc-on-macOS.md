@@ -26,7 +26,8 @@ Before installing EGSnrc on macOS, ensure the software listed below is available
 4. the GNU `make` utility
 5. *optional:* the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
 6. *optional:* the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
-8. *optional:* the Qt4 development tools (to compile the Qt graphical user interfaces)
+7. *optional:* Open Motif development package, to compile dosxyz_show
+8. *optional:* the Qt5 development tools (to compile the Qt graphical user interfaces)
 
 ### Compilers and GNU make utility
 
@@ -72,6 +73,22 @@ brew install xquartz
 brew install grace
 ```
 The Terminal command to launch the native X11 version of Grace is `xmgrace`.
+
+### Open Motif
+
+You don't need Open Motif to run EGSnrc simulations. However, to compile the `dosxyz_show` application (for visualizing voxelized phantoms and dose distributions), you need the Open Motif library development files. To install it, run the following command in the macOS Terminal:
+
+```
+brew install openmotif
+```
+
+### Qt GUIs
+
+Compiling the Qt GUIs is necessary on macOS, since no pre-compiled version is provided. The EGSnrc GUIs require Qt version 5, which can be installed with the following command in the macOS Terminal:
+
+```
+brew install qt5
+```
 
 ## 2. Download EGSnrc
 
