@@ -78,7 +78,7 @@ with a list of revisions. Reporting local revisions ensures that anyone is able
 to reproduce the exact state of the software that is cited, even if has been
 modified.
 
-### Reporting code modifications
+### Reporting core code modifications
 
 Ideally, changes are provided as a patch file, which makes it easy to re-build
 the exact version of EGSnrc which is referred to. If EGSnrc is installed via
