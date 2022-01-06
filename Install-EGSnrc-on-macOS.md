@@ -82,7 +82,7 @@ You don't need Open Motif to run EGSnrc simulations. However, to compile the `do
 brew install openmotif
 ```
 
-### Qt GUIs
+### Qt5 development tools
 
 Compiling the EGSnrc graphical user interfaces is necessary on macOS, since no pre-compiled version is provided. The EGSnrc GUIs require Qt version 5, which can be installed with the following command in the macOS Terminal:
 
