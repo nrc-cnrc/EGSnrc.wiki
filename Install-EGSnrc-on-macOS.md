@@ -114,6 +114,8 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 3. Change directory to the desired install location: `cd path/to/your/install/location`
 4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
 
+Consider the [Upgrading instructions](https://github.com/nrc-cnrc/EGSnrc/wiki/Upgrading-EGSnrc) which propose a few additional steps in the installation procedure to manage upgrades more easily with the `git` version control software, and to facilitate [citing your local code modifications](https://github.com/nrc-cnrc/EGSnrc/wiki/Citing-EGSnrc#citing-egsnrc-with-code-modifications) unequivocally.
+
 ### Option 2: Download a zipped archive
 
 1. Download the compressed image [EGSnrc-master.zip](https://github.com/nrc-cnrc/EGSnrc/archive/master.zip)
