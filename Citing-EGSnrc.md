@@ -78,6 +78,8 @@ with a list of revisions. Reporting local revisions ensures that anyone is able
 to reproduce the exact state of the software that is cited, even if has been
 modified.
 
+If you have followed the installation steps for [easy EGSnrc upgrade](https://github.com/nrc-cnrc/EGSnrc/wiki/Upgrading-EGSnrc), then you can follow [those instructions](https://github.com/nrc-cnrc/EGSnrc/wiki/Upgrading-EGSnrc#listing-all-local-modifications) to cite all code modifications. Otherwise, you can follow the instructions below to do it by hand, so to speak.
+
 ### Reporting core code modifications
 
 Ideally, changes are provided as a patch file, which makes it easy to re-build
