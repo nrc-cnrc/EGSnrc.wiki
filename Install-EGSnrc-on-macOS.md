@@ -56,7 +56,7 @@ While Tcl/Tk is not essential to run EGSnrc simulations, it proves useful if you
 echo 'puts [info patchlevel]; exit 0' | wish    # should report version 8.0 or newer
 ```
 
-Note that recent macOS releases (starting with version 11, Big Sur) warn that `The system version of Tk is deprecated and may be removed in a future release. Please don't rely on it.` If the system version is indeed removed from macOS, simply install Tcl/Tk with Homebrew using the following command in the Terminal:
+Note that recent macOS releases (starting with version 11, Big Sur) warn that `The system version of Tk is deprecated and may be removed in a future release. Please don't rely on it.` If the system version is indeed removed from macOS in a future release or update, simply install Tcl/Tk with Homebrew using the following command in the Terminal:
 
 ```
 brew install tcl-tk
