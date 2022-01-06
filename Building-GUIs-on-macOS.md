@@ -8,8 +8,6 @@ To compile the EGSnrc Qt graphical user interfaces on macOS, open the Terminal a
 6. Go to `$HEN_HOUSE/gui/egs_inprz` and issue the `make` command
 7. Go to `$HEN_HOUSE/egs++/view` and issue the `make` command
 
-Note that `qmake` uses its own compiler configuration, in `$QTDIR/mkspecs`.
-
 You should now be able to launch each GUI from the Terminal command line:
 
 ```bash
@@ -17,3 +15,5 @@ open -a egs_gui
 open -a egs_inprz
 open -a egs_view
 ```
+
+(Note that `qmake` uses its own compiler configuration, located inside the `$QTDIR/mkspecs` directory.)
