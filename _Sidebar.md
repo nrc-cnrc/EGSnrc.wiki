@@ -25,6 +25,7 @@
 * [[Visualizing or parsing 3ddose files|Visualizing or parsing 3ddose files]]
 
 ### **Developers**
+* [[Effective bug reports]]
 * [[Coding style]]
 * [[Commit messages|Git commit messages]]
 * [[Merge pull requests|Merging pull requests]]
