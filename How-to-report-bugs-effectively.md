@@ -127,7 +127,7 @@ I get bug reports from all around the world. Many of them are from non-native En
 
 - Above all, be precise. Programmers like precision.
 
-_Disclaimer I've never actually seen a mongoose or an antelope. My zoology may be inaccurate._
+_Disclaimer: I've never actually seen a mongoose or an antelope. My zoology may be inaccurate._
 
 
 Copyright © 1999 Simon Tatham.
