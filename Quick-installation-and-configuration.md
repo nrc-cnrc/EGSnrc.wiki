@@ -2,11 +2,11 @@ Here is the quickest way to download and configure EGSnrc using terminal command
 
 ### 1. Install `expect`
 
-This method uses the `expect` software (which answers terminal prompts automatically). You can install `expect` with `yum install expect` on redhat-based linux, `apt install expect` on debian-based linux, or `brew install expect` on macOS, or the equivalent package manager on your system.
+The `expect` software is used to answer configuration questions automatically. You can install `expect` with `yum install expect` on redhat-based linux, `apt install expect` on debian-based linux, or `brew install expect` on macOS; or the equivalent package manager on your system.
 
 ### 2. Clone and configure
 
-Once all prerequisites and the `expect` software is available, you can clone and configure EGSnrc using the following commands in the terminal (bash syntax):
+Once all prerequisites and the `expect` software are installed, you can clone and configure EGSnrc using the following commands in the terminal (bash syntax):
 
 ```bash
 git clone https://github.com/nrc-cnrc/EGSnrc.git
@@ -33,3 +33,13 @@ source /home/username/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
 You can either add these commands in your shell login file (as suggested), or for a throwaway installation just enter them in the terminal.
 
 If you are installing on a system where EGSnrc is already installed, take care not to confuse paths between the two installations. Inspect your system PATH variable with `echo $PATH` to confirm that the intended EGSnrc instance of EGSnrc is visible, or issue `type mortran3.exe`, which should confirm the full path to your newly installed version (otherwise fix your PATH variable accordingly).
+
+### 4. Verify
+
+Change to the newly installed `$EGS_HOME` directory, then inside the `egs_app` directory; build the application and run the sample input:
+
+```
+cd $EGS_HOME/egs_app
+make
+egs_app -i slab.egsinp
+```
