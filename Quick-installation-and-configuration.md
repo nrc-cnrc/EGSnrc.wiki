@@ -1,16 +1,22 @@
 Here is the quickest way to download and configure EGSnrc using terminal commands in Linux or macOS. This proves convenient for situations where frequent installation is required, for example in the development, testing or deployment of EGSnrc. Users should still consult the more detailed instructions to understand the software prerequisites before proceeding with installation. **Note that the EGSnrc applications and graphical user interfaces are _not_ compiled with this quick installation method.**
 
+### 1. Install `expect`
+
 This method uses the `expect` software (which answers terminal prompts automatically). You can install `expect` with `yum install expect` on redhat-based linux, `apt install expect` on debian-based linux, or `brew install expect` on macOS, or the equivalent package manager on your system.
+
+### 2. Clone and configure
 
 Once all prerequisites and the `expect` software is available, you can clone and configure EGSnrc using the following commands in the terminal:
 
 ```bash
-$ git clone https://github.com/nrc-cnrc/EGSnrc.git
-$ cd EGSnrc
-$ HEN_HOUSE/scripts/configure.expect $(git rev-parse --short HEAD) 3
+git clone https://github.com/nrc-cnrc/EGSnrc.git
+cd EGSnrc
+HEN_HOUSE/scripts/configure.expect $(git rev-parse --short HEAD) 3
 ```
 
 Here `$(git rev-parse --short HEAD)` names the configuration after the precise EGSnrc version (commit hash), but you can use another name if you want. The last `3` on the line means that no applications will be pre-compiled, you can use `1` instead to compile all of them (which takes longer).
+
+### 3. Set environment variables
 
 When the compilation of EGSnrc is done, there will be a message to guide you in setting environment variables, which ends with
 
