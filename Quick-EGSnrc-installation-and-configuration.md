@@ -1,4 +1,4 @@
-Here is the quickest way to download and configure EGSnrc using terminal commands in Linux or macOS. This proves convenient for situations where frequent installation is required, for example in the development, testing or deployment of EGSnrc. Users should still consult the more detailed instructions to understand the software prerequisites before proceeding with installation. **Note that the EGSnrc applications and graphical user interfaces are _not_ compiled with this quick installation method.**
+Here is the quickest way to download and configure EGSnrc using terminal commands in Linux or macOS. This proves convenient when frequent installation is required, for example in the development, testing or deployment of EGSnrc. Users should still consult the more detailed instructions to understand the software prerequisites before proceeding with installation. **Note that the EGSnrc applications and graphical user interfaces are _not_ compiled with this quick installation method.**
 
 ### 1. Install `expect`
 
