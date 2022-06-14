@@ -6,7 +6,7 @@ This method uses the `expect` software (which answers terminal prompts automatic
 
 ### 2. Clone and configure
 
-Once all prerequisites and the `expect` software is available, you can clone and configure EGSnrc using the following commands in the terminal:
+Once all prerequisites and the `expect` software is available, you can clone and configure EGSnrc using the following commands in the terminal (bash syntax):
 
 ```bash
 git clone https://github.com/nrc-cnrc/EGSnrc.git
@@ -14,7 +14,9 @@ cd EGSnrc
 HEN_HOUSE/scripts/configure.expect $(git rev-parse --short HEAD) 3
 ```
 
-Here `$(git rev-parse --short HEAD)` names the configuration after the precise EGSnrc version (commit hash), but you can use another name if you want. The last `3` on the line means that no applications will be pre-compiled, you can use `1` instead to compile all of them (which takes longer).
+Here `$(git rev-parse --short HEAD)` names the configuration after the precise EGSnrc version (commit hash) that is being configured, but you can use another name if you want. The last `3` on the line means that no applications will be pre-compiled, you can use `1` instead to compile all of them (which takes longer).
+
+If you want configuration options that are different from the defaults, you can edit answers in `HEN_HOUSE/scripts/configure.expect` to suit your needs.
 
 ### 3. Set environment variables
 
