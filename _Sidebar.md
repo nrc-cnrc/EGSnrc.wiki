@@ -15,6 +15,7 @@
 * [[Install on macOS|Install EGSnrc on macOS]]
 * [[Install on Windows|Install EGSnrc on Windows]]
 * [[Quick installation|Quick EGSnrc installation and configuration]]
+* [[Upgrading|Upgrading EGSnrc]]
 
 ### **Documentation**
 
