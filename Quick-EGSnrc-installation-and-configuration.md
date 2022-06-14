@@ -26,9 +26,9 @@ You can edit answers in `HEN_HOUSE/scripts/configure.expect` if you want configu
 
 ### 3. Set environment variables
 
-When the compilation of EGSnrc is done, there will be a message to guide you in setting environment variables, which ends with
-
+When the configuration completes, guidance is provided to set environment varialbes:
 ```
+(...)
 export EGS_HOME=/home/username/EGSnrc/egs_home/
 export EGS_CONFIG=/home/username/EGSnrc/HEN_HOUSE/specs/a6fc389.conf
 source /home/username/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
