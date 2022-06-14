@@ -1,0 +1,27 @@
+Here is the quickest way to download and configure EGSnrc using terminal commands in Linux or macOS. This proves convenient for situations where frequent installation is required, for example in the development, testing or deployment of EGSnrc. Users should still consult the more detailed instructions to understand the software prerequisites before proceeding with installation. **Note that the EGSnrc applications and graphical user interfaces are _not_ compiled with this quick installation method.**
+
+This method uses the `expect` software (which answers terminal prompts automatically). You can install `expect` with `yum install expect` on redhat-based linux, `apt install expect` on debian-based linux, or `brew install expect` on macOS, or the equivalent package manager on your system.
+
+Once all prerequisites and the `expect` software is available, you can clone and configure EGSnrc using the following commands in the terminal:
+
+```bash
+$ git clone https://github.com/nrc-cnrc/EGSnrc.git
+$ cd EGSnrc
+$ HEN_HOUSE/scripts/configure.expect $(git rev-parse --short HEAD) 3
+```
+
+Here `$(git rev-parse --short HEAD)` names the configuration after the precise EGSnrc version (commit hash), but you can use another name if you want. The last `3` on the line means that no applications will be pre-compiled, you can use `1` instead to compile all of them (which takes longer).
+
+When the compilation of EGSnrc is done, there will be a message to guide you in setting environment variables, which ends with
+
+```
+export EGS_HOME=/home/username/EGSnrc/egs_home/
+export EGS_CONFIG=/home/username/EGSnrc/HEN_HOUSE/specs/a6fc389.conf
+source /home/username/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
+
+###############################################################################
+```
+
+You can either add these commands in your shell login file (as suggested), or for a throwaway installation just enter them in the terminal.
+
+If you are installing on a system where EGSnrc is already installed, take care not to confuse paths between the two installations. Inspect your system PATH variable with `echo $PATH` to confirm that the intended EGSnrc instance of EGSnrc is visible, or issue `type mortran3.exe`, which should confirm the full path to your newly installed version (otherwise fix your PATH variable accordingly).
