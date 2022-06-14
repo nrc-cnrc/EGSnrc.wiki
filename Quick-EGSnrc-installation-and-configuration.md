@@ -26,7 +26,8 @@ You can edit answers in `HEN_HOUSE/scripts/configure.expect` if you want configu
 
 ### 3. Set environment variables
 
-When the configuration completes, guidance is provided to set environment variables, ending with:
+Configuration ends with some guidance to set environment variables and sourcing shell additions. The message ends with lines *similar* to (for your installation path):
+
 ```
 (...)
 
