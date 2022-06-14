@@ -2,7 +2,13 @@ Here is the quickest way to download and configure EGSnrc using terminal command
 
 ### 1. Install `expect`
 
-The `expect` software is used to answer configuration questions automatically. You can install `expect` with `yum install expect` on redhat-based linux, `apt install expect` on debian-based linux, or `brew install expect` on macOS; or the equivalent package manager on your system.
+The `expect` software is used to answer configuration questions automatically. You can install `expect` with your operating system package manager, for example:
+
+```
+yum install expect   ### on redhat-based linux
+apt install expect   ### on debian-based linux
+brew install expect  ### on macOS
+```
 
 ### 2. Clone and configure
 
