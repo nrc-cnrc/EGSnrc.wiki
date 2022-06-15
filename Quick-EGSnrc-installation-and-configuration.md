@@ -36,9 +36,9 @@ source /home/username/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
 ###############################################################################
 ```
 
-You can either add these commands in your shell login file (as suggested), or for a throwaway installation just enter them in the terminal.
+You can either add these commands in your shell login file (as suggested), or just enter them in the terminal for a throwaway installation.
 
-If you are installing on a system where EGSnrc is already installed, take care not to confuse paths between the two installations. Inspect your system PATH variable with `echo $PATH` to confirm that the intended EGSnrc instance of EGSnrc is visible, or issue the command `type mortran3.exe`, which should confirm the full path to your newly installed version. Otherwise fix your `$PATH` variable accordingly sot that the newly installed version paths appear first in the `$PATH`.
+**Note:** If you are installing on a system where EGSnrc is already installed, ensure your distinguish the two installation paths. Inspect your system PATH variable with `echo $PATH` to confirm that the intended EGSnrc instance of EGSnrc is visible, or issue the command `type mortran3.exe`, which should confirm the full path to your newly installed version. Otherwise fix your `$PATH` variable accordingly sot that the newly installed instance paths appear first in the `$PATH`.
 
 ### 4. Verify
 
