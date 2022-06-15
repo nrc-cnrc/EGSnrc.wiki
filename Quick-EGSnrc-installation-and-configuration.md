@@ -20,9 +20,7 @@ cd EGSnrc
 HEN_HOUSE/scripts/configure.expect $(git rev-parse --short HEAD) 3
 ```
 
-Here `$(git rev-parse --short HEAD)` names the configuration after the precise EGSnrc version (commit hash), but you can use another name if you want. The last `3` on the line means that no application will be pre-compiled. You can pre-compile all of them by specifying `1` instead (which takes longer).
-
-You can edit answers in `HEN_HOUSE/scripts/configure.expect` if you want configuration options that are different from the defaults.
+Here `$(git rev-parse --short HEAD)` names the configuration after the precise EGSnrc version (commit hash), but you can use another name if you want. The last `3` on the line means that no application will be pre-compiled. You can pre-compile all of them by specifying `1` instead (which takes longer). If you want configuration options that are different from the defaults, you can edit prompt answers in `HEN_HOUSE/scripts/configure.expect` accordingly.
 
 ### 3. Set environment variables
 
