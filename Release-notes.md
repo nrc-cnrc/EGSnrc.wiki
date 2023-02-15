@@ -41,12 +41,6 @@ requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Aissue+is%3Aclosed+clos
 [#895](https://github.com/nrc-cnrc/EGSnrc/pull/895) Fix revert egsphant to egs_brachy encoding
 [#878](https://github.com/nrc-cnrc/EGSnrc/pull/878) Fix BEAMnrc synchdmlc component module bugs
 
-| BEAMnrc and DOSXYZnrc
-|:------------------------------------------------------------
-[#906](https://github.com/nrc-cnrc/EGSnrc/pull/906) Add 3ddose_tools as a third-party submodule
-[#895](https://github.com/nrc-cnrc/EGSnrc/pull/895) Fix #894: revert egsphant to egs_brachy encoding
-[#878](https://github.com/nrc-cnrc/EGSnrc/pull/878) Fix BEAMnrc synchdmlc component module bugs
-
 ## EGSnrc 2021
 
 Listed below are the most notable changes introduced in [EGSnrc 2021](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2021), released on 18 April 2021. For the detailed list of changes, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2021) or use the terminal command `git log v2020..v2021`. You may also review the full list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2021-04-15) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2021-04-15).
