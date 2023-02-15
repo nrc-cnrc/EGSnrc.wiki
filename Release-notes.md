@@ -1,5 +1,6 @@
 ## Releases
 
+- [EGSnrc 2023](#egsnrc-2023)
 - [EGSnrc 2021](#egsnrc-2021)
 - [EGSnrc 2020](#egsnrc-2020)
 - [EGSnrc 2019](#egsnrc-2019)
@@ -11,6 +12,40 @@
 <!-- ## Since the lastest release
 
 Listed below are the most notable changes introduced in the development branch since the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the `develop` branch [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) or use the terminal command `git log develop`. You may also review the current list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). -->
+
+## EGSnrc 2023
+
+Listed below are the most notable changes introduced in [EGSnrc
+2023](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2023), released on 15
+February 2023 (there was no release in 2022). For the detailed list of changes, browse the corresponding [commit
+history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (terminal command `git log v2021..v2023`) or view [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2021..v2023) since the previous release. You may also review the full list of preceding
+[closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+closed%3A%3C%3D2023-02-15) and [closed pull
+requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Aissue+is%3Aclosed+closed%3A%3C%3D2023-02-15) prior to the release date.
+
+| EGSnrc core
+|:------------------------------------------------------------
+| [#958](https://github.com/nrc-cnrc/EGSnrc/pull/958) Fix photonuclear cross section biasing when using cross section enhancement
+[#845](https://github.com/nrc-cnrc/EGSnrc/pull/845) Fix serious bug in MCDF-XCOM photoelectric routine
+[#705](https://github.com/nrc-cnrc/EGSnrc/pull/705) Fix wrong I-value for aluminum alloys
+
+| egs++
+|:------------------------------------------------------------
+[#896](https://github.com/nrc-cnrc/EGSnrc/pull/896) Use position/direction from base source for the radionuclide source
+[#887](https://github.com/nrc-cnrc/EGSnrc/pull/887) **Implement EGS_Mesh geometry for simulation inside CAD models**
+[#836](https://github.com/nrc-cnrc/EGSnrc/pull/836) Add generic fluence scoring ausgab object (AO)
+[#759](https://github.com/nrc-cnrc/EGSnrc/pull/759) Fix egs++ 3ddose output and change getMass to getVolume
+
+| BEAMnrc and DOSXYZnrc
+|:------------------------------------------------------------
+[#906](https://github.com/nrc-cnrc/EGSnrc/pull/906) Add 3ddose_tools as a third-party submodule
+[#895](https://github.com/nrc-cnrc/EGSnrc/pull/895) Fix revert egsphant to egs_brachy encoding
+[#878](https://github.com/nrc-cnrc/EGSnrc/pull/878) Fix BEAMnrc synchdmlc component module bugs
+
+| BEAMnrc and DOSXYZnrc
+|:------------------------------------------------------------
+[#906](https://github.com/nrc-cnrc/EGSnrc/pull/906) Add 3ddose_tools as a third-party submodule
+[#895](https://github.com/nrc-cnrc/EGSnrc/pull/895) Fix #894: revert egsphant to egs_brachy encoding
+[#878](https://github.com/nrc-cnrc/EGSnrc/pull/878) Fix BEAMnrc synchdmlc component module bugs
 
 ## EGSnrc 2021
 
