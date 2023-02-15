@@ -31,7 +31,7 @@ requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Aissue+is%3Aclosed+clos
 | egs++
 |:------------------------------------------------------------
 [#896](https://github.com/nrc-cnrc/EGSnrc/pull/896) Use position/direction from base source for the radionuclide source
-[#887](https://github.com/nrc-cnrc/EGSnrc/pull/887) **Implement EGS_Mesh geometry for simulation inside CAD models**
+[#887](https://github.com/nrc-cnrc/EGSnrc/pull/887) Implement EGS_Mesh geometry for simulation inside CAD models
 [#836](https://github.com/nrc-cnrc/EGSnrc/pull/836) Add generic fluence scoring ausgab object (AO)
 [#759](https://github.com/nrc-cnrc/EGSnrc/pull/759) Fix egs++ 3ddose output and change getMass to getVolume
 
