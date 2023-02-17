@@ -10,7 +10,7 @@ The first authors are I Kawrakow and DWO Rogers, and the remaining authors are
 listed alphabetically. The reference year 2000 corresponds to the initial
 release of EGSnrc. The identifier
 [doi:10.4224/40001303](https://doi.org/10.4224/40001303) currently resolves to
-the EGSnrc page in within [nrc-publications.canada.ca/](https://nrc-publications.canada.ca/), but it is preferable to cite the
+the EGSnrc page in [nrc-publications.canada.ca/](https://nrc-publications.canada.ca/), but it is preferable to cite the
 perennial doi, in case the repository is moved to another location in the
 future. Consider also citing the [EGSnrc scientific papers](#EGSnrc-papers)
 that are relevant to your work.
