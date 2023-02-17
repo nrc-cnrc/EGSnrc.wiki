@@ -41,6 +41,11 @@ history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v202
 [#895](https://github.com/nrc-cnrc/EGSnrc/pull/895) Fix revert egsphant to egs_brachy encoding
 [#878](https://github.com/nrc-cnrc/EGSnrc/pull/878) Fix BEAMnrc synchdmlc component module bugs
 
+### New contributors
+
+* **@mpayrits** made their first contribution in [#717](https://github.com/nrc-cnrc/EGSnrc/pull/717)
+* **@MartinMartinov** made their first contribution in [#759](https://github.com/nrc-cnrc/EGSnrc/pull/759)
+
 ### All changes
 
 (chronological order)
@@ -90,14 +95,7 @@ history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v202
 * Merge branch develop into master for 2023 release  by @ftessier in [#965](https://github.com/nrc-cnrc/EGSnrc/pull/965)
 * Fix egs_cbct and egs_fac compilation errors for v2023 release by @ftessier in [#968](https://github.com/nrc-cnrc/EGSnrc/pull/968)
 
-### New contributors
-
-* **@mpayrits** made their first contribution in [#717](https://github.com/nrc-cnrc/EGSnrc/pull/717)
-* **@MartinMartinov** made their first contribution in [#759](https://github.com/nrc-cnrc/EGSnrc/pull/759)
-
-### Full changelog
-
-https://github.com/nrc-cnrc/EGSnrc/compare/v2021...v2023
+[Full changelog](https://github.com/nrc-cnrc/EGSnrc/compare/v2021...v2023)
 
 ## EGSnrc 2021
 
