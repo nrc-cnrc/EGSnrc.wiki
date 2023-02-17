@@ -8,17 +8,12 @@
 - [EGSnrc 2017](#egsnrc-2017)
 - [EGSnrc 2016](#egsnrc-2016)
 
-
-<!-- ## Since the lastest release
-
-Listed below are the most notable changes introduced in the development branch since the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the `develop` branch [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) or use the terminal command `git log develop`. You may also review the current list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). -->
-
 ## EGSnrc 2023
 
 Listed below are the most notable changes introduced in [EGSnrc
 2023](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2023), released on 15
-February 2023 (there was no release in 2022). For the detailed list of changes, browse the [commit
-history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v2023`), or view [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2021..v2023) since the previous release (`git log --patch v2021..v2023`). You may also review the list of [all pull requests](#all-changes) merged for this release (further down) and [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+closed%3A%3C%3D2023-02-15).
+February 2023 (there was no release in 2022). You may also review the list of [all pull requests](#all-changes) merged for this release (further down) For more information about the changes, you may browse the [commit
+history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v2023`), or view [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2021..v2023) since the previous release (`git log --patch v2021..v2023`)
 
 ### Most notable changes
 
