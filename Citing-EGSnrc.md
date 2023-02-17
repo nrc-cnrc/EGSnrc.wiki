@@ -164,7 +164,7 @@ comparison:
 diff -u -r $HEN_HOUSE/user_codes $EGS_HOME | grep -v "Only in $EGS_HOME"
 ```
 
-For example, say I modified my `$EGS_HOME` copies of files `dosxyznrc/dosxyznrc.mortran` and `egs_chamber/egs_chamber.cpp`; the above command reports my modifications:
+For example, say you modified your `$EGS_HOME` copies of files `dosxyznrc/dosxyznrc.mortran` and `egs_chamber/egs_chamber.cpp`; the above command reports your modifications:
 
 ```diff
 diff -u -r HEN_HOUSE/user_codes/dosxyznrc/dosxyznrc_user_macros.mortran egs_home/dosxyznrc/dosxyznrc_user_macros.mortran
