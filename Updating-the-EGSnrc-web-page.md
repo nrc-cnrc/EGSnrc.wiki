@@ -48,9 +48,21 @@ where the `EGSnrc-manuals.zip` file is an archive of an `EGSnrc-manuals`
 directory which contains the other pdf files and zipped directories of the html
 manuals: `pirs3100.zip` and `pirs898.zip`.
 
+To do this, you could do:
+```shell
+mkdir doc; cd doc
+cp $HEN_HOUSE/doc/src/*.pdf ./
+cp -r $HEN_HOUSE/doc/src/pirs3100-g-html ./pirs3100
+cp -r $HEN_HOUSE/doc/src/pirs898-html ./pirs898
+zip -r pirs3100.zip pirs3100
+zip -r pirs898.zip pirs898
+zip EGSnrc-manuals.zip *.pdf *.zip
+rm pirs3100.zip pirs898.zip; cd ..
+```
+
 Finally, commit and force push changes:
 ```shell
 git add doc
 git commit -a
-git push --force origin gh-pages
+git push --force-with-lease origin gh-pages
 ```
