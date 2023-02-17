@@ -18,9 +18,9 @@ Listed below are the most notable changes introduced in the development branch s
 Listed below are the most notable changes introduced in [EGSnrc
 2023](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2023), released on 15
 February 2023 (there was no release in 2022). For the detailed list of changes, browse the [commit
-history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v2023`) or view [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2021..v2023) since the previous release (`git log --patch v2021..v2023`). You may also review the full list of preceding
-[closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+closed%3A%3C%3D2023-02-15) and [closed pull
-requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Aissue+is%3Aclosed+closed%3A%3C%3D2023-02-15) prior to the release date.
+history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v2023`), or view [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2021..v2023) since the previous release (`git log --patch v2021..v2023`). You may also review the list of pull requests merged for this release (further down) and [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+closed%3A%3C%3D2023-02-15).
+
+### Most notable changes
 
 | EGSnrc core
 |:------------------------------------------------------------
@@ -40,6 +40,64 @@ requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Aissue+is%3Aclosed+clos
 [#906](https://github.com/nrc-cnrc/EGSnrc/pull/906) Add 3ddose_tools as a third-party submodule
 [#895](https://github.com/nrc-cnrc/EGSnrc/pull/895) Fix revert egsphant to egs_brachy encoding
 [#878](https://github.com/nrc-cnrc/EGSnrc/pull/878) Fix BEAMnrc synchdmlc component module bugs
+
+### All changes
+
+(chronological order)
+
+* Fix g bug: SEGFAULT when using spectrum by @mainegra in [#714](https://github.com/nrc-cnrc/EGSnrc/pull/714)
+* Fix buffer overflow from scoring bin rounding by @mxxo in [#864](https://github.com/nrc-cnrc/EGSnrc/pull/864)
+* Check that ir is not -1 for region dose scoring by @mxxo in [#829](https://github.com/nrc-cnrc/EGSnrc/pull/829)
+* Document NRC brems cross section option by @mxxo in [#877](https://github.com/nrc-cnrc/EGSnrc/pull/877)
+* Fix buffer overflow from scoring vacuum media dose by @mxxo in [#861](https://github.com/nrc-cnrc/EGSnrc/pull/861)
+* Fix serious bug in MCDF-XCOM PE routine by @mainegra in [#845](https://github.com/nrc-cnrc/EGSnrc/pull/845)
+* Increase the list of colours for the BEAMnrc gui by @rtownson in [#713](https://github.com/nrc-cnrc/EGSnrc/pull/713)
+* Add git hash, branch and compile time to egs++ output by @rtownson in [#414](https://github.com/nrc-cnrc/EGSnrc/pull/414)
+* Fix #573: wrong I-value for aluminum alloys by @ftessier in [#705](https://github.com/nrc-cnrc/EGSnrc/pull/705)
+* Guard against more than one track_scoring object in egsinp by @mxxo in [#751](https://github.com/nrc-cnrc/EGSnrc/pull/751)
+* Fix out-of-bounds read in `egs_view` by making region arrays the same size by @mxxo in [#756](https://github.com/nrc-cnrc/EGSnrc/pull/756)
+* Fix a mistake in the getting-started solutions by @rtownson in [#787](https://github.com/nrc-cnrc/EGSnrc/pull/787)
+* Document egs++ rng definition block by @mxxo in [#794](https://github.com/nrc-cnrc/EGSnrc/pull/794)
+* Fix #803 a quiksyncdef error from DYNJAWS in BEAMnrc GUI by @rtownson in [#806](https://github.com/nrc-cnrc/EGSnrc/pull/806)
+* Increase $MIN_GAP from 0.01 cm to 1e-5 cm by @blakewalters in [#852](https://github.com/nrc-cnrc/EGSnrc/pull/852)
+* Add SAD back to particle Z before DOSXYZnrc phsp scoring by @blakewalters in [#854](https://github.com/nrc-cnrc/EGSnrc/pull/854)
+* Fix a flurznrc bug reading the SLOTE parameter by @rtownson in [#871](https://github.com/nrc-cnrc/EGSnrc/pull/871)
+* Add check for maximum number of particles to addphsp by @blakewalters in [#729](https://github.com/nrc-cnrc/EGSnrc/pull/729)
+* Fix `ReadCT_DICOM()` to work with slices of arbitrary size by @mpayrits in [#717](https://github.com/nrc-cnrc/EGSnrc/pull/717)
+* Update compiler flags to require c++14 standard by @ftessier in [#703](https://github.com/nrc-cnrc/EGSnrc/pull/703)
+* added -mcmodel=medium as a default compiler flag by @crcrewso in [#725](https://github.com/nrc-cnrc/EGSnrc/pull/725)
+* Fix BEAMnrc synchdmlc component module bugs by @blakewalters in [#878](https://github.com/nrc-cnrc/EGSnrc/pull/878)
+* Add the dirt density file used by icrm-hpge-example by @rtownson in [#721](https://github.com/nrc-cnrc/EGSnrc/pull/721)
+* Add checks for gcc version when setting the default c++ standard by @rtownson in [#899](https://github.com/nrc-cnrc/EGSnrc/pull/899)
+* Fix git branch logging and egs_home vs HEN_HOUSE code comparisons by @rtownson in [#898](https://github.com/nrc-cnrc/EGSnrc/pull/898)
+* Use position/direction sampling from base source for radionuclide sources by @ftessier in [#896](https://github.com/nrc-cnrc/EGSnrc/pull/896)
+* Fix #904: avoid gcc -mcmodel flag on macos systems by @ftessier in [#905](https://github.com/nrc-cnrc/EGSnrc/pull/905)
+* Option: output sparse binary dose file instead of 3ddose in DOSXYZnrc by @marenaud in [#405](https://github.com/nrc-cnrc/EGSnrc/pull/405)
+* Fix egs++ 3ddose output and change getMass to getVolume by @MartinMartinov in [#759](https://github.com/nrc-cnrc/EGSnrc/pull/759)
+* Fix mlce comment by @blakewalters in [#931](https://github.com/nrc-cnrc/EGSnrc/pull/931)
+* Fix logging of git hash and compile time for BEAMnrc by @rtownson in [#915](https://github.com/nrc-cnrc/EGSnrc/pull/915)
+* Add some minor documentation about input loops by @rtownson in [#909](https://github.com/nrc-cnrc/EGSnrc/pull/909)
+* Fix configure_c++ on macOS by @mchamberland in [#908](https://github.com/nrc-cnrc/EGSnrc/pull/908)
+* Fix #894: revert egsphant to egs_brachy encoding by @ftessier in [#895](https://github.com/nrc-cnrc/EGSnrc/pull/895)
+* Implement EGS_Mesh geometry for simulation inside CAD models by @mxxo in [#887](https://github.com/nrc-cnrc/EGSnrc/pull/887)
+* Add 3ddose_tools as a third-party submodule by @ftessier in [#906](https://github.com/nrc-cnrc/EGSnrc/pull/906)
+* Fix various small issues ahead of release by @ftessier in [#893](https://github.com/nrc-cnrc/EGSnrc/pull/893)
+* Fix #945, #804: egs_chamber examples don't run by default by @rtownson in [#952](https://github.com/nrc-cnrc/EGSnrc/pull/952)
+* Run astyle on egs++ before release by @ftessier in [#954](https://github.com/nrc-cnrc/EGSnrc/pull/954)
+* A generic fluence scoring ausgab object (AO) by @mainegra in [#836](https://github.com/nrc-cnrc/EGSnrc/pull/836)
+* Fix #949: compiler errors of egs_mesh on mac by @rtownson in [#950](https://github.com/nrc-cnrc/EGSnrc/pull/950)
+* Fix photonuclear cross section biasing when using cross section enhancement by @ftessier in [#958](https://github.com/nrc-cnrc/EGSnrc/pull/958)
+* Merge branch develop into master for 2023 release  by @ftessier in [#965](https://github.com/nrc-cnrc/EGSnrc/pull/965)
+* Fix egs_cbct and egs_fac compilation errors for v2023 release by @ftessier in [#968](https://github.com/nrc-cnrc/EGSnrc/pull/968)
+
+### New Contributors
+
+* @mpayrits made their first contribution in https://github.com/nrc-cnrc/EGSnrc/pull/717
+* @MartinMartinov made their first contribution in https://github.com/nrc-cnrc/EGSnrc/pull/759
+
+### Full Changelog
+
+https://github.com/nrc-cnrc/EGSnrc/compare/v2021...v2023
 
 ## EGSnrc 2021
 
