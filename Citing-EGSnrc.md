@@ -87,9 +87,9 @@ the exact version of EGSnrc which is referred to. If EGSnrc is installed via
 `git clone`, then it is easy to generate a list of differences and a patch file
 with git commands.
 
-By way of example, say I am using EGSnrc v2020 (which corresponds to commit
-7b994519), but that I changed some files. Upon going inside the top EGSnrc
-directory (where the HEN_HOUSE is located), I can generate a list of changes
+By way of example, say you are using EGSnrc v2020 (which corresponds to commit
+7b994519), but that you changed some files. Upon going inside the top EGSnrc
+directory (where the HEN_HOUSE is located), you can generate a list of changes
 with the `git diff` command, which yields:
 
 ```diff
@@ -124,7 +124,7 @@ index 4aff08c..d2944bf 100644
 This indicates that there are 2 files that have been modified compared to the
 pristine reference version v2020: `HEN_HOUSE/src/egsnrc.mortran` and
 `HEN_HOUSE/src/emf_macros.mortran`, and the changes are spelled out for each
-file. This output is already in the expected format for patching, so I can
+file. This output is already in the expected format for patching, so you can
 simply copy-paste the output in a file or redirect the output to create a patch
 file:
 
@@ -134,7 +134,7 @@ git diff > mypatch
 
 This patch file should then be supplied as electronic Supplementary Material in
 a publication, or else provided upon request to other researchers seeking to
-use this exact EGSnrc version, including the modifications. At the other end,
+use this exact EGSnrc version, including your modifications. At the other end,
 one can apply `mypatch` by checking out the `v2020` version of EGSnrc and
 issuing the following command inside the repository (typically the top-level
 `EGSnrc` directory):
