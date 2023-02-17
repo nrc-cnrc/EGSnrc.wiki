@@ -43,12 +43,12 @@ history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v202
 
 ### New contributors
 
-* **@mpayrits** made their first contribution in [#717](https://github.com/nrc-cnrc/EGSnrc/pull/717)
-* **@MartinMartinov** made their first contribution in [#759](https://github.com/nrc-cnrc/EGSnrc/pull/759)
+* [**@mpayrits**](https://github.com/mpayrits) made their first contribution in [#717](https://github.com/nrc-cnrc/EGSnrc/pull/717)
+* [**@MartinMartinov**](https://github.com/MartinMartinov) made their first contribution in [#759](https://github.com/nrc-cnrc/EGSnrc/pull/759)
 
 ### All changes
 
-(chronological order)
+(chronological order, **full changelog:** https://github.com/nrc-cnrc/EGSnrc/compare/v2021...v2023)
 
 * Fix g bug: SEGFAULT when using spectrum by @mainegra in [#714](https://github.com/nrc-cnrc/EGSnrc/pull/714)
 * Fix buffer overflow from scoring bin rounding by @mxxo in [#864](https://github.com/nrc-cnrc/EGSnrc/pull/864)
@@ -94,10 +94,6 @@ history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v202
 * Fix photonuclear cross section biasing when using cross section enhancement by @ftessier in [#958](https://github.com/nrc-cnrc/EGSnrc/pull/958)
 * Merge branch develop into master for 2023 release  by @ftessier in [#965](https://github.com/nrc-cnrc/EGSnrc/pull/965)
 * Fix egs_cbct and egs_fac compilation errors for v2023 release by @ftessier in [#968](https://github.com/nrc-cnrc/EGSnrc/pull/968)
-
-### Full changelog
-
-https://github.com/nrc-cnrc/EGSnrc/compare/v2021...v2023
 
 ## EGSnrc 2021
 
