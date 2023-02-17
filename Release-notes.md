@@ -18,7 +18,7 @@ Listed below are the most notable changes introduced in the development branch s
 Listed below are the most notable changes introduced in [EGSnrc
 2023](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2023), released on 15
 February 2023 (there was no release in 2022). For the detailed list of changes, browse the [commit
-history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v2023`), or view [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2021..v2023) since the previous release (`git log --patch v2021..v2023`). You may also review the list of pull requests merged for this release (further down) and [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+closed%3A%3C%3D2023-02-15).
+history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v2023`), or view [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2021..v2023) since the previous release (`git log --patch v2021..v2023`). You may also review the list of [all pull requests](#all-changes) merged for this release (further down) and [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+closed%3A%3C%3D2023-02-15).
 
 ### Most notable changes
 
