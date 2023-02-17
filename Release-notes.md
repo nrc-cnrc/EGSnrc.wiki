@@ -95,7 +95,9 @@ history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v202
 * Merge branch develop into master for 2023 release  by @ftessier in [#965](https://github.com/nrc-cnrc/EGSnrc/pull/965)
 * Fix egs_cbct and egs_fac compilation errors for v2023 release by @ftessier in [#968](https://github.com/nrc-cnrc/EGSnrc/pull/968)
 
-[Full changelog](https://github.com/nrc-cnrc/EGSnrc/compare/v2021...v2023)
+### Full changelog
+
+https://github.com/nrc-cnrc/EGSnrc/compare/v2021...v2023
 
 ## EGSnrc 2021
 
