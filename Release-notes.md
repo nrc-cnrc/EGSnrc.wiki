@@ -92,8 +92,8 @@ history](https://github.com/nrc-cnrc/EGSnrc/commits/v2023) (`git log v2021..v202
 
 ### New contributors
 
-* @mpayrits made their first contribution in [#717](https://github.com/nrc-cnrc/EGSnrc/pull/717)
-* @MartinMartinov made their first contribution in [#759](https://github.com/nrc-cnrc/EGSnrc/pull/759)
+* **@mpayrits** made their first contribution in [#717](https://github.com/nrc-cnrc/EGSnrc/pull/717)
+* **@MartinMartinov** made their first contribution in [#759](https://github.com/nrc-cnrc/EGSnrc/pull/759)
 
 ### Full changelog
 
