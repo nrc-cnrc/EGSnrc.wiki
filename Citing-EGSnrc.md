@@ -6,7 +6,7 @@ EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
 doi:10.4224/40001303 (2000).
 ```
 
-The first authors are **I Kawrakow** and **DWO Rogers,** and the remaining authors are
+The first authors are **I. Kawrakow** and **D.W.O. Rogers,** and the remaining authors are
 listed alphabetically. The reference year 2000 corresponds to the initial
 release of EGSnrc. The identifier
 [doi:10.4224/40001303](https://doi.org/10.4224/40001303) currently resolves to
