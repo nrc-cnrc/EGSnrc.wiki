@@ -29,7 +29,7 @@ EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
 doi:10.4224/40001303 [release v2021] (2000).
 ```
 
-The release tag you are working with is given by the terminal command `git describe --tags`.
+The release tag of an official EGSnrc installation is given by the terminal command `git describe --tags`.
 Published work should be based on an official release of EGSnrc, without modifications. 
 However, in some cases you might need to cite a specific version
 *between* official releases, or even your own
