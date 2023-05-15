@@ -30,7 +30,7 @@ doi:10.4224/40001303 [release v2021] (2000).
 ```
 
 The tag of an official EGSnrc release is given by the terminal command `git describe --tags`.
-Published work should be based on an official release of EGSnrc, without modifications. 
+**Published work should be based on an official release of EGSnrc, without modifications.** 
 However, in some cases you might need to cite a specific version
 *between* official releases, or even your own
 [code modifications](#citing-egsnrc-with-code-modifications). For instance,
