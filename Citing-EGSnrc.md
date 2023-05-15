@@ -6,7 +6,7 @@ EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
 doi:10.4224/40001303 (2000).
 ```
 
-The first authors are I Kawrakow and DWO Rogers, and the remaining authors are
+The first authors are **I Kawrakow** and **DWO Rogers,** and the remaining authors are
 listed alphabetically. The reference year 2000 corresponds to the initial
 release of EGSnrc. The identifier
 [doi:10.4224/40001303](https://doi.org/10.4224/40001303) currently resolves to
@@ -29,8 +29,9 @@ EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
 doi:10.4224/40001303 [release v2021] (2000).
 ```
 
-To the extent possible, published work should be based on an offical release of
-EGSnrc. However, in some cases you might need to cite a specific version
+The release tag you are working with is given by the command `git describe --tags`.
+Published work should be based on an official release of EGSnrc. 
+However, in some cases you might need to cite a specific version
 *between* official releases, or even your own
 [code modifications](#citing-egsnrc-with-code-modifications). For instance,
 perhaps your work relates to a feature that is still in development
