@@ -1,20 +1,18 @@
-If you wish to compile the Qt GUIs yourself, for example to make changes to egs_gui, egs_view, egs_inprz or egs_configure, it is necessary to install Qt developer tools. The following are instructions to compile dynamically linked EGSnrc Qt graphical user interfaces on linux.
+If you wish to compile the Qt GUIs yourself, for example to make changes to egs_gui, egs_view, egs_inprz or egs_configure, it is necessary to install the Qt developer tools. The following are instructions to compile dynamically linked EGSnrc Qt graphical user interfaces on Linux. **These instructions are meant for users that are well-acquainted with Linux terminal command and environment variables, and who can install software on their computer (otherwise, please seek support from your system administrator).**
 
 *Note that `qmake` uses its own compiler configuration, in `$QTDIR/mkspecs`*
 
 ### Qt5 Instructions
 
-In the current 2018 `develop` branch and future releases, the Qt GUIs are compatible with Qt5 (and Qt4).
-
-1. Ensure you have installed and configured the EGSnrc `develop` branch.
+1. Ensure you have installed and configured the EGSnrc on your system.
 2. Install the Qt5 development tools, e.g., `qt5-default` and `qt5-qmake` for Ubuntu or WSL.
-3. Define the `QTDIR` environment variable as the path of the Qt5 directory, e.g., `export QTDIR=/usr/lib/qt5` on Ubuntu (check that the `qmake` binary is in the `$QTDIR/bin/` directory).
-4. Define the `QT_SELECT` environment variable as `export QT_SELECT=qt5`.
+3. Define the `QTDIR` environment variable as the path of the Qt5 directory, e.g., `export QTDIR=/usr/lib/qt5` on Ubuntu (check that the `qmake` binary is indeed in the `$QTDIR/bin/` directory).
+4. Define the `QT_SELECT` environment variable to select Qt5 compilation: `export QT_SELECT=qt5`.
 5. Go to `$HEN_HOUSE/egs++/view` and issue the `make clean; make` command. If compilers have changed, first issue `make realclean`.
 
 **To build all GUIs**
 
-6. Go to `$HEN_HOUSE/gui` and issue the `make clean; make` command to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the three subdirectories.
+6. Go to `$HEN_HOUSE/gui` and issue the command `make clean; make` to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the three subdirectories.
 7. If the compiler complains it cannot find the `zlib.h` file, install the package that provides this basic header. On Ubuntu, for example, issue the following command in a terminal: `sudo apt-get install zlib1g-dev`.
 
 **To build individual GUIs**
@@ -34,7 +32,7 @@ In the 2018 release of the `master` branch, the GUIs are compatible with Qt4.
 
 **To build all GUIs**
 
-4. Go to `$HEN_HOUSE/gui` and issue the `make clean; make` command to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the three subdirectories.
+4. Go to `$HEN_HOUSE/gui` and issue the command `make clean; make` to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the three subdirectories.
 
 **To build individual GUIs**
 
