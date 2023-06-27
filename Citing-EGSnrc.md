@@ -275,4 +275,3 @@ Lobo J, Popescu IA. [Two new DOSXYZnrc sources for 4D Monte Carlo simulations of
 ### EDKnrc
 
 Mainegra-Hing E, Rogers DWO, Kawrakow I. [Calculation of photon energy deposition kernels and electron dose point kernels in water](https://doi.org/10.1118/1.1861412). *Medical Physics* **32**, 685&#8211;699 (2005).
-
