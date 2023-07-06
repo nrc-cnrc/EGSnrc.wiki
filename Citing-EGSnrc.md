@@ -57,7 +57,7 @@ those point to new commits as the software evolves.
 Here is a sample BibTeX entry for citing EGSnrc:
 
 ```bibtex
-@misc{egsnrc,
+@software{egsnrc,
   title        = {EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport},
   author       = {Kawrakow, I and Rogers, DWO and Mainegra-Hing, E and Tessier, F and Townson, RW and Walters, BRB},
   year         = {2000},
