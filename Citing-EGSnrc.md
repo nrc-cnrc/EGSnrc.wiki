@@ -10,9 +10,9 @@ The first authors are **I. Kawrakow** and **D.W.O. Rogers,** and the remaining a
 listed alphabetically. The reference year 2000 corresponds to the initial
 release of EGSnrc. The identifier
 [doi:10.4224/40001303](https://doi.org/10.4224/40001303) currently resolves to
-the an EGSnrc page in the NRC Publications Archive, and it is strongly to cite the
+the EGSnrc page in the NRC Publications Archive, and it is strongly recommended to cite the
 perennial doi in case the software repository is moved to another location in the
-future. Consider also citing the [EGSnrc scientific papers](#EGSnrc-papers)
+future. Please also cite the [EGSnrc scientific papers](#EGSnrc-papers)
 that are relevant to your work.
 
 ## Citing a specific version
@@ -61,7 +61,7 @@ Here is a sample BibTeX entry for citing EGSnrc:
   title        = {EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport},
   author       = {Kawrakow, I and Rogers, DWO and Mainegra-Hing, E and Tessier, F and Townson, RW and Walters, BRB},
   year         = {2000},
-  howpublished = {\href{https://doi.org/10.4224/40001303}{doi:10.4224/40001303} [release v2021]}
+  howpublished = {\href{https://doi.org/10.4224/40001303}{doi:10.4224/40001303} [release v2023]}
 }
 ```
 
