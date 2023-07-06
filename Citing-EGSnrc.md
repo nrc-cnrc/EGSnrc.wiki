@@ -26,7 +26,7 @@ date remains the original release year 2000):
 ```
 Kawrakow I, Rogers DWO, Mainegra-Hing E, Tessier F, Townson RW, Walters BRB.
 EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
-doi:10.4224/40001303 [release v2021] (2000).
+doi:10.4224/40001303 [release v2023] (2000).
 ```
 
 The tag of an official EGSnrc release is given by the terminal command `git describe --tags`.
@@ -66,7 +66,7 @@ Here is a sample BibTeX entry for citing EGSnrc:
 ```
 
 If `\usepackage{hyperref}` if not available to provide the `\href` command, then
-simply use `howpublished = {doi:10.4224/40001303 [release v2021]}`.
+simply use `howpublished = {doi:10.4224/40001303 [release v2023]}`.
 
 
 ## Citing EGSnrc with code modifications
