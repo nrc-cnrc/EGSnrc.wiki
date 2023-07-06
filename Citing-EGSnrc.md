@@ -54,7 +54,7 @@ those point to new commits as the software evolves.
 
 ### BibTex entry
 
-Here is a sample BibTeX entry for citing EGSnrc:
+Here is a BibTeX entry for citing EGSnrc:
 
 ```bibtex
 @software{egsnrc,
