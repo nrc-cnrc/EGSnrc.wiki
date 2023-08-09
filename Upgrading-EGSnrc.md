@@ -495,7 +495,8 @@ configuration up to date:
 
 ```bash
 > git add HEN_HOUSE/specs/
-> git add --force egs_home/
+> rsync -av HEN_HOUSE/user_codes/ egs_home/
+> git add -u egs_home/
 > git commit -m "Update configuration and egs_home for 2022 release"
 ```
 
