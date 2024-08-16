@@ -49,6 +49,13 @@ You should set your editor to remove end-of-line (EOL) whitespace upon saving, t
 ```bash
 grep -ERl -I '\s+$' .
 ```
+
+If you have [ripgrep](https://github.com/BurntSushi/ripgrep) installed, the following equivalent command is at least an order of magnitude faster:
+
+```bash
+rg -l '\s+$' .
+```
+
 To remove EOL whitespace in all files in a directory, use:
 ```bash
 # bash shell
