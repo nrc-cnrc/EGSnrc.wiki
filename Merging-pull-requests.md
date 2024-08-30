@@ -35,7 +35,6 @@ Preparing to merge a feature branch into develop involves the following steps:
     ```bash
     git push --force-with-lease
     ```
-11. Wait for continuous integration (Travis-CI) check.
 
 At this point the branch is ready for merging into develop. On github, there are three options in the merge button menu:
 
