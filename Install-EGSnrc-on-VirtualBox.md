@@ -177,6 +177,8 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     sudo apt -y install imagej kate
     ``` 
 
+Note: On Ubuntu 24, install qt5-qmake instead of qt5-default.
+
 2. Clone the EGSnrc repository and (optionally) checkout the `develop` branch, with the following commands:
 
     ```
