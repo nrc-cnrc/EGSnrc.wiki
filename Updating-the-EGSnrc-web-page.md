@@ -24,7 +24,7 @@ git reflog expire --expire=now --all
 git gc --aggressive --prune=now
 ```
 
-Then create a new `doc` directory and copy the new pdfs there so it contains:
+Then create a new `doc` directory and copy the new pdfs there so it contains (see below for steps):
 
 ```shell
 EGSnrc-manuals.zip
