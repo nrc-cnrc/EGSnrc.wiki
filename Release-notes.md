@@ -16,6 +16,21 @@ Listed below are the most notable changes introduced in [EGSnrc
 January 2025 (there was no release in 2024). You can also review the list of [all pull requests](#all-changes) merged for this release. More fine-grained information about modifications is provided by the [commit
 history](https://github.com/nrc-cnrc/EGSnrc/commits/v2025) (`git log v2023..v2025`) and the list of [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2023..v2025) since the previous release (`git log --patch v2023..v2025`).
 
+### Most notable changes
+
+| egs++ new features
+|:------------------------------------------------------------
+Add isotropic source filtering by medium by @rtownson in [#1219](https://github.com/nrc-cnrc/EGSnrc/pull/1219)
+Add dynamic geometries and dynamic shapes by @rtownson in [#1197](https://github.com/nrc-cnrc/EGSnrc/pull/1197)
+Add the egs_gammaspec app by @rtownson in [#910](https://github.com/nrc-cnrc/EGSnrc/pull/910)
+
+| egs++ bug fixes
+|:------------------------------------------------------------
+Several improvements and bug fixes for egs kerma by @mainegra in [#1196](https://github.com/nrc-cnrc/EGSnrc/pull/1196), [#1236](https://github.com/nrc-cnrc/EGSnrc/pull/1236)
+egs_fluence_scoring: Fix several bugs by @mainegra in [#1105](https://github.com/nrc-cnrc/EGSnrc/pull/1105)
+Fix egs++ iaea phsp scoring electron energy by @rtownson in [#1077](https://github.com/nrc-cnrc/EGSnrc/pull/1077)
+Fix #1065: Source collection fluence by @blakewalters in [#1076](https://github.com/nrc-cnrc/EGSnrc/pull/1076)
+
 ### All changes
 
 (chronological order, **full changelog:** https://github.com/nrc-cnrc/EGSnrc/compare/v2023...v2025)
@@ -43,7 +58,6 @@ history](https://github.com/nrc-cnrc/EGSnrc/commits/v2025) (`git log v2023..v202
 * egs_fluence_scoring: Fix several bugs by @mainegra in [#1105](https://github.com/nrc-cnrc/EGSnrc/pull/1105)
 * Configuration and documentation for building and running in Codespaces or Development Container by @markphip in [#1101](https://github.com/nrc-cnrc/EGSnrc/pull/1101)
 * Add support for Linux aarch64 architecture (ARM) by @markphip in [#1100](https://github.com/nrc-cnrc/EGSnrc/pull/1100)
-* Add dynamic motion for shapes using egs_dynamic_shape by @rtownson in [#1092](https://github.com/nrc-cnrc/EGSnrc/pull/1092)
 * Fix a c++14 mingw compiler error and some warnings by @rtownson in [#1082](https://github.com/nrc-cnrc/EGSnrc/pull/1082)
 * Fix egs++ iaea phsp scoring electron energy by @rtownson in [#1077](https://github.com/nrc-cnrc/EGSnrc/pull/1077)
 * Fix #1065: Source collection fluence by @blakewalters in [#1076](https://github.com/nrc-cnrc/EGSnrc/pull/1076)
@@ -51,7 +65,6 @@ history](https://github.com/nrc-cnrc/EGSnrc/commits/v2025) (`git log v2023..v202
 * Fix egs_xyzrepeater bug by @mainegra in [#1069](https://github.com/nrc-cnrc/EGSnrc/pull/1069)
 * Fix #1031: Added pegsless source files to edknrc.make by @blakewalters in [#1055](https://github.com/nrc-cnrc/EGSnrc/pull/1055)
 * Fix errors in flurznrc_template.egsinp by @blakewalters in [#1054](https://github.com/nrc-cnrc/EGSnrc/pull/1054)
-* Add egs_dynamic_geometry and egs_view time viewing by @a-l-demelo in [#1022](https://github.com/nrc-cnrc/EGSnrc/pull/1022)
 * Fix #1018: Number of brems events miscounted for DBS in BEAMnrc by @rtownson in [#1019](https://github.com/nrc-cnrc/EGSnrc/pull/1019)
 * Fix radiative splitting ao by @mainegra in [#1011](https://github.com/nrc-cnrc/EGSnrc/pull/1011)
 * Increase $MXBRSPLIT to 5000 by @blakewalters in [#1005](https://github.com/nrc-cnrc/EGSnrc/pull/1005)
