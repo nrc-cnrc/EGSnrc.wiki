@@ -221,9 +221,9 @@ specific references for the various software components and features of EGSnrc:
 
 ### EGSnrc core
 
-Karwakow I. [Accurate condensed history Monte Carlo simulation of electron transport. I. EGSnrc, the new EGS4 version](https://doi.org/10.1118/1.598917). *Medical Physics* **27**, 485&#8211;498 (2000).
+Kawrakow I. [Accurate condensed history Monte Carlo simulation of electron transport. I. EGSnrc, the new EGS4 version](https://doi.org/10.1118/1.598917). *Medical Physics* **27**, 485&#8211;498 (2000).
 
-Karwakow I. [Accurate condensed history Monte Carlo simulation of electron transport. II. Application to ion chamber response simulations](https://doi.org/10.1118/1.598918). *Medical Physics* **27**, 499&#8211;513 (2000).
+Kawrakow I. [Accurate condensed history Monte Carlo simulation of electron transport. II. Application to ion chamber response simulations](https://doi.org/10.1118/1.598918). *Medical Physics* **27**, 499&#8211;513 (2000).
 
 Buckley LA, Kawrakow I, Rogers DWO. [CSnrc: Correlated sampling Monte Carlo calculations using EGSnrc: Implementation of correlated sampling in EGSnrc](https://doi.org/10.1118/1.1813891). *Medical Physics* **31**, 3425&#8211;3435 (2004).
 
