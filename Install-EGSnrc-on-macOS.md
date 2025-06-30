@@ -13,7 +13,7 @@ Installing EGSnrc on macOS involves 3 steps:
 A convenient way to install software on macOS is via the [Homebrew](https://brew.sh/) package manager. Install it by running the following command in the macOS Terminal: 
 
 ```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
 ### Prerequisites
