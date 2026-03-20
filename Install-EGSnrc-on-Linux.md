@@ -116,7 +116,7 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 `export HEN_HOUSE="" EGS_HOME="" EGS_CONFIG=""`
 3. Go to your EGSnrc directory: `cd path/to/EGSnrc/directory`
 4. Launch the configuration script: `./HEN_HOUSE/scripts/configure`
-5. Answer prompts and follow instructions rigorously
+5. Answer prompts and follow instructions rigorously (most defaults should be fine on modern linux systems)
 6. In your shell resource file (e.g. ~/.bashrc), insert commands to define `$EGS_HOME`, `$EGS_CONFIG` and source EGSnrc additions, *as prescribed at the end of the user configuration script* <br />
 7. Start a new terminal (or log out and back in again) to ensure the shell resource file is read
 8. From the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases/latest), download `EGSnrc-guis-linux.tar.gz`, which provides pre-compiled EGSnrc graphical user interfaces. Or better yet, consider [compiling them yourself](https://github.com/nrc-cnrc/EGSnrc/wiki/Building-GUIS-on-Linux).
