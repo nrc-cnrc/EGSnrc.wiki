@@ -46,11 +46,10 @@ doi:10.4224/40001303 [commit 7b99451] (2000).
 
 Again, the citation date remains the initial release year 2000. If using a
 commit hash, ensure that it exists on the
-[master branch](https://github.com/nrc-cnrc/EGSnrc/commits/master) or the
-[develop branch](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the
-repository. *All other commits are considered temporary and will eventually be
-pruned from the project.* At any rate, **do not cite branch names**, since
-those point to new commits as the software evolves.
+[master branch](https://github.com/nrc-cnrc/EGSnrc/commits/master) of the
+repository. *All other commits, including those on the develop branch, are 
+considered temporary subject to change or pruning.* In any case, **avoid 
+citing branch names**, since those point to new commits as the software evolves.
 
 ### BibTex entry
 
