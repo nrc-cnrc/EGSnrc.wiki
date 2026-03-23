@@ -31,25 +31,11 @@ doi:10.4224/40001303 [release v2023] (2000).
 
 The tag of an official EGSnrc release is given by the terminal command `git describe --tags`.
 **Published work should be based on an official release of EGSnrc, without modifications.** 
-However, in some cases you might need to cite a specific version
-*between* official releases, or even your own
-[code modifications](#citing-egsnrc-with-code-modifications). For instance,
-perhaps your work relates to a feature that is still in development
-(on the `develop` branch). In this case, cite the explicit commit hash (at
-least 7 characters), for example:
 
-```
-Kawrakow I, Rogers DWO, Mainegra-Hing E, Tessier F, Townson RW, Walters BRB.
-EGSnrc toolkit for Monte Carlo simulation of ionizing radiation transport,
-doi:10.4224/40001303 [commit 7b99451] (2000).
-```
-
-Again, the citation date remains the initial release year 2000. If using a
-commit hash, ensure that it exists on the
-[master branch](https://github.com/nrc-cnrc/EGSnrc/commits/master) of the
-repository. *All other commits, including those on the develop branch, are 
-considered temporary subject to change or pruning.* In any case, **avoid 
-citing branch names**, since those point to new commits as the software evolves.
+Note that only the commits on the `master` branch are permanent. all other commits, 
+*including those on the develop branch,* are considered temporary subject to change 
+or pruning. In any case, **do not citing branch names**, since the branches advance
+as the software evolves.
 
 ### BibTex entry
 
