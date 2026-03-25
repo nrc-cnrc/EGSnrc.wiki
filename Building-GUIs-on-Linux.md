@@ -7,7 +7,6 @@ If you wish to compile the Qt GUIs yourself, for example to make changes to egs_
 1. Ensure you have installed and configured the EGSnrc on your system.
 2. Install the Qt5 development tools. On Ubuntu, the required components are `build-essential qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools`.
 3. Define the `QTDIR` environment variable as the path of the Qt5 directory, e.g., `export QTDIR=/usr/lib/qt5` on Ubuntu (check that the `qmake` binary is indeed in the `$QTDIR/bin/` directory).
-4. Define the `QT_SELECT` environment variable to select Qt5 compilation: `export QT_SELECT=qt5`.
 5. Go to `$HEN_HOUSE/egs++/view` and issue the `make clean; make` command. If compilers have changed, first issue `make realclean`.
 
 **To build all GUIs**
