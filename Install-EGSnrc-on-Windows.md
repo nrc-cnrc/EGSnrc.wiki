@@ -74,12 +74,11 @@ mingw32-make --version            # should report "GNU Make" on first line
 
 ### Tcl/Tk
 
-While Tcl/Tk is not essential to run EGSnrc simulations, it is necessary if you want to use EGSnrc graphical user interfaces: previewRZ, beamnrc_gui, dosxyznrc_gui, and beamdp_gui. You can download an installer for Tcl/Tk from [[http://www.activestate.com/activetcl/downloads]].
+While Tcl/Tk is not essential to run EGSnrc simulations, it is necessary if you want to use EGSnrc graphical user interfaces: previewRZ, beamnrc_gui, dosxyznrc_gui, and beamdp_gui. 
 
-| Windows 10 example
-|:--------------------------------------------------
-| If you want to use the Tcl/Tk GUIs, download [ActiveTcl](http://www.activestate.com/activetcl/downloads). Install the **Windows 64-bit, x64** installer. In this example, we use version 8.6.4.1. <br />[[/images/egs_win_install_7.png]]
-| Run the ActiveTcl installer. The installer should automatically update your `PATH` environment variable. <br />[[/images/egs_win_install_8.png]]
+You can download an installer for Tcl/Tk from [[https://www.magicsplat.com/tcl-installer/index.html#downloads]].
+
+When you launch a Tcl/Tk GUI, you may need to choose the application to open the file. The default location is: C:\Users\YourUsername\AppData\Local\Apps\Tcl90\bin\wish.exe
 
 ### Grace on Windows: QtGrace
 
