@@ -71,7 +71,7 @@ If you prefer to use the native X11 implementation of Grace (the same that is av
 brew install xquartz
 brew install grace
 ```
-The Terminal command to launch the native X11 version of Grace is `xmgrace`.
+The Terminal command to launch the native X11 version of Grace is `xmgrace`. Note that you may need to set the environment variable `DISPLAY=:0`.
 
 ### Open Motif
 
