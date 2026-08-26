@@ -9,6 +9,81 @@
 - [EGSnrc 2017](#egsnrc-2017)
 - [EGSnrc 2016](#egsnrc-2016)
 
+## EGSnrc 2026
+
+Listed below are the most notable changes introduced in [EGSnrc
+2026](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2026), released on 26
+August 2026. You can also review the list of [all pull requests](#all-changes) merged for this release. More fine-grained information about modifications is provided by the [commit
+history](https://github.com/nrc-cnrc/EGSnrc/commits/v2026) (`git log v2025..v2026`) and the list of [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2025..v2026) since the previous release (`git log --patch v2025..v2026`).
+
+### Most notable changes
+| egs++ new features
+|:------------------------------------------------------------
+Integrate ESTAR density effect corrections into EGSnrc by @rtownson in [#888](https://github.com/nrc-cnrc/EGSnrc/pull/888)
+Add triangular mesh support and octree acceleration by @a-l-demelo in [#1057](https://github.com/nrc-cnrc/EGSnrc/pull/1057)
+Add egs_view egsinp editor with autocompletion, and Qt6 support by @Xuan-Zheng05 in [#1164](https://github.com/nrc-cnrc/EGSnrc/pull/1164)
+A novel particle source egs_focal_spot_source for egs++ by @Apelova in [#1251](https://github.com/nrc-cnrc/EGSnrc/pull/1251)
+Add mesh support to egs_dose_scoring by @rtownson in [#1276](https://github.com/nrc-cnrc/EGSnrc/pull/1276)
+
+| egs++ bug fixes
+|:------------------------------------------------------------
+Fix #1312: egs_phd bug for radionuclide and phsp by @rtownson in [#1314](https://github.com/nrc-cnrc/EGSnrc/pull/1314)
+Fix phsp scoring outside the geometry on entry by @rtownson in [#1273](https://github.com/nrc-cnrc/EGSnrc/pull/1273)
+Fix dynamic geometry critical bug in some apps by @rtownson in [#1401](https://github.com/nrc-cnrc/EGSnrc/pull/1401)
+
+| EGSnrc core
+|:------------------------------------------------------------
+Fix #1422: Electric field work not applied to energy of charged particles by @rtownson in [#1430](https://github.com/nrc-cnrc/EGSnrc/pull/1430)
+
+| Mortran codes
+|:------------------------------------------------------------
+Fix #1253: RZ codes IAEA phase-space particle charge not used by @rtownson in [#1256](https://github.com/nrc-cnrc/EGSnrc/pull/1256)
+
+### All merged pull requests
+
+(chronological order, full changelog: https://github.com/nrc-cnrc/EGSnrc/compare/v2025...v2026)
+
+* Fix #1253: RZ codes IAEA phase-space particle charge not used by @rtownson in [#1256](https://github.com/nrc-cnrc/EGSnrc/pull/1256)
+* Refine issue templates for clarity and consistency by @ftessier in [#1199](https://github.com/nrc-cnrc/EGSnrc/pull/1199)
+* Fix edknrc $MXREG to match $MAXCDOSE and $MAXRADII by @rtownson in [#1217](https://github.com/nrc-cnrc/EGSnrc/pull/1217)
+* Fix fluence rectangle transform bug by @blakewalters in [#1259](https://github.com/nrc-cnrc/EGSnrc/pull/1259)
+* Add a check in egs_isotropic_source that max_phi > min_phi by @rtownson in [#1329](https://github.com/nrc-cnrc/EGSnrc/pull/1329)
+* Fix gcc14 compiler support by @rtownson in [#1342](https://github.com/nrc-cnrc/EGSnrc/pull/1342)
+* Remove ambiguous terminology with "restart" across EGSnrc by @ftessier in [#1215](https://github.com/nrc-cnrc/EGSnrc/pull/1215)
+* Fix g calc type 1 bug by @mainegra in [#1228](https://github.com/nrc-cnrc/EGSnrc/pull/1228)
+* Fix phsp scoring outside the geometry on entry by @rtownson in [#1273](https://github.com/nrc-cnrc/EGSnrc/pull/1273)
+* Fix #1312: egs_phd bug for radionuclide and phsp by @rtownson in [#1314](https://github.com/nrc-cnrc/EGSnrc/pull/1314)
+* Fix #1340: qt5 egs_view compiler error for QMainWindow by @rtownson in [#1341](https://github.com/nrc-cnrc/EGSnrc/pull/1341)
+* Fix egs_cbct combining crashed runs by @rtownson in [#1363](https://github.com/nrc-cnrc/EGSnrc/pull/1363)
+* Zero energy deposited by track ends in vacuum by @blakewalters in [#1144](https://github.com/nrc-cnrc/EGSnrc/pull/1144)
+* Fix #512: pegsless error reading media consisting of a single element by @blakewalters in [#1182](https://github.com/nrc-cnrc/EGSnrc/pull/1182)
+* Change configure.expect script to overwrite existing .conf by @rtownson in [#1222](https://github.com/nrc-cnrc/EGSnrc/pull/1222)
+* Add ensdf parsing to ignore NN neutron record by @rtownson in [#1243](https://github.com/nrc-cnrc/EGSnrc/pull/1243)
+* Bug fix and minor fluence calculations issues by @mainegra in [#1267](https://github.com/nrc-cnrc/EGSnrc/pull/1267)
+* Fix Th-234 LNHB ensdf parsing bug by @rtownson in [#1270](https://github.com/nrc-cnrc/EGSnrc/pull/1270)
+* Fix #1300: egs_view segmentation fault with dynamic geometries by @rtownson in [#1307](https://github.com/nrc-cnrc/EGSnrc/pull/1307)
+* Fix bug in egs_circle_perpendicular by @rtownson in [#1380](https://github.com/nrc-cnrc/EGSnrc/pull/1380)
+* Add getLastTime to egs_radionuclide_source by @rtownson in [#1381](https://github.com/nrc-cnrc/EGSnrc/pull/1381)
+* Integrate ESTAR density effect corrections into EGSnrc by @rtownson in [#888](https://github.com/nrc-cnrc/EGSnrc/pull/888)
+* Add triangular mesh support and octree acceleration by @a-l-demelo in [#1057](https://github.com/nrc-cnrc/EGSnrc/pull/1057)
+* Improve label parsing and add labels to egs_kerma by @rtownson in [#1343](https://github.com/nrc-cnrc/EGSnrc/pull/1343)
+* A novel particle source egs_focal_spot_source for egs++ by @Apelova in [#1251](https://github.com/nrc-cnrc/EGSnrc/pull/1251)
+* Add egs_view egsinp editor with autocompletion, and Qt6 support by @Xuan-Zheng05 in [#1164](https://github.com/nrc-cnrc/EGSnrc/pull/1164)
+* Update egs-parallel PBS submission scripts by @rtownson in [#1234](https://github.com/nrc-cnrc/EGSnrc/pull/1234)
+* Add mesh support to egs_dose_scoring by @rtownson in [#1276](https://github.com/nrc-cnrc/EGSnrc/pull/1276)
+* Small stuff - standing PR for typo fixes by @rtownson in [#1323](https://github.com/nrc-cnrc/EGSnrc/pull/1323)
+* Remove the need for a ramp when using egsphant files by @rtownson in [#1336](https://github.com/nrc-cnrc/EGSnrc/pull/1336)
+* Add missing include in egs_focal_spot_source by @rtownson in [#1387](https://github.com/nrc-cnrc/EGSnrc/pull/1387)
+* Add 'fwhm' input key to angular spread source by @cptfinch in [#1384](https://github.com/nrc-cnrc/EGSnrc/pull/1384)
+* Fix radionuclide beta spectrum output directory by @rtownson in [#1398](https://github.com/nrc-cnrc/EGSnrc/pull/1398)
+* Fix dynamic geometry critical bug in some apps by @rtownson in [#1401](https://github.com/nrc-cnrc/EGSnrc/pull/1401)
+* Fix compiler error in egs_ng_geometry by @rtownson in [#1407](https://github.com/nrc-cnrc/EGSnrc/pull/1407)
+* Fix infinite loop in egs_isotropic_source by @MattInglisWhalen in [#1418](https://github.com/nrc-cnrc/EGSnrc/pull/1418)
+* Fix #1422: Electric field work not applied to energy of charged particles by @rtownson in [#1430](https://github.com/nrc-cnrc/EGSnrc/pull/1430)
+* Overhaul the estar code design by @rtownson in [#1396](https://github.com/nrc-cnrc/EGSnrc/pull/1396)
+* Improve egs_editor performance, fix egs_editor library names bug by @rtownson in [#1443](https://github.com/nrc-cnrc/EGSnrc/pull/1443)
+* Fix egs_configure and windows compilation with estar by @rtownson in [#1445](https://github.com/nrc-cnrc/EGSnrc/pull/1445)
+
 ## EGSnrc 2025
 
 Listed below are the most notable changes introduced in [EGSnrc
@@ -31,7 +106,7 @@ egs_fluence_scoring: Fix several bugs by @mainegra in [#1105](https://github.com
 Fix egs++ iaea phsp scoring electron energy by @rtownson in [#1077](https://github.com/nrc-cnrc/EGSnrc/pull/1077)
 Fix #1065: Source collection fluence by @blakewalters in [#1076](https://github.com/nrc-cnrc/EGSnrc/pull/1076)
 
-### All changes
+### All merged pull requests
 
 (chronological order, **full changelog:** https://github.com/nrc-cnrc/EGSnrc/compare/v2023...v2025)
 
