@@ -17,6 +17,14 @@ Listed below are the most notable changes introduced in [EGSnrc
 August 2026. You can also review the list of [all pull requests](#all-changes) merged for this release. More fine-grained information about modifications is provided by the [commit
 history](https://github.com/nrc-cnrc/EGSnrc/commits/v2026) (`git log v2025..v2026`) and the list of [all file modifications](https://github.com/nrc-cnrc/EGSnrc/compare/v2025..v2026) since the previous release (`git log --patch v2025..v2026`).
 
+### Executive summary
+This release includes some pretty big new features! In particular:
+
+- Materials can now be fully defined inside the input file and will use the same algorithm that the ESTAR website used for density corrections. No more messing around with .pegs4dat or .density files (but you can if you want)!
+- Check out the new **Editor** tab in `egs_view`. This tab lets you edit your .egsinp files with autocompletion support and syntax highlighting. It's brand new, so please report any bugs or requests!
+- Tetrahedral mesh files were already supported, but now there's direct STL (triangular) mesh support. One surface & material per file.
+- In terms of terminology, it's worth noting that we've removed usage of *restart* when talking about phase-space files, because it was confusing when combined with talk of restarting a simulation. So now we *rewind* a phase-space and *resume* a simulation.
+
 ### Most notable changes
 | egs++ new features
 |:------------------------------------------------------------
