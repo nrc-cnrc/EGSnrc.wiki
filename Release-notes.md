@@ -24,15 +24,16 @@ Add triangular mesh support and octree acceleration by @a-l-demelo in [#1057](ht
 Add egs_view egsinp editor with autocompletion, and Qt6 support by @Xuan-Zheng05 in [#1164](https://github.com/nrc-cnrc/EGSnrc/pull/1164)
 A novel particle source egs_focal_spot_source for egs++ by @Apelova in [#1251](https://github.com/nrc-cnrc/EGSnrc/pull/1251)
 Add mesh support to egs_dose_scoring by @rtownson in [#1276](https://github.com/nrc-cnrc/EGSnrc/pull/1276)
+Remove the need for a ramp when using egsphant files by @rtownson in [#1336](https://github.com/nrc-cnrc/EGSnrc/pull/1336)
 
 | egs++ bug fixes
 |:------------------------------------------------------------
 Fix #1312: egs_phd bug for radionuclide and phsp by @rtownson in [#1314](https://github.com/nrc-cnrc/EGSnrc/pull/1314)
-Fix phsp scoring outside the geometry on entry by @rtownson in [#1273](https://github.com/nrc-cnrc/EGSnrc/pull/1273)
 Fix dynamic geometry critical bug in some apps by @rtownson in [#1401](https://github.com/nrc-cnrc/EGSnrc/pull/1401)
 
 | EGSnrc core
 |:------------------------------------------------------------
+Remove ambiguous terminology with "restart" across EGSnrc by @ftessier in [#1215](https://github.com/nrc-cnrc/EGSnrc/pull/1215)
 Fix #1422: Electric field work not applied to energy of charged particles by @rtownson in [#1430](https://github.com/nrc-cnrc/EGSnrc/pull/1430)
 
 | Mortran codes
