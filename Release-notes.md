@@ -1,5 +1,6 @@
 ## Releases
 
+- [EGSnrc 2026](#egsnrc-2026)
 - [EGSnrc 2025](#egsnrc-2025)
 - [EGSnrc 2023](#egsnrc-2023)
 - [EGSnrc 2021](#egsnrc-2021)
