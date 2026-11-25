@@ -34,7 +34,7 @@ The tag of an official EGSnrc release is given by the terminal command `git desc
 
 Note that only the commits on the `master` branch are permanent. all other commits, 
 *including those on the develop branch,* are considered temporary subject to change 
-or pruning. In any case, **do not citing branch names**, since the branches advance
+or pruning. In any case, **avoid citing branch names**, since the branches advance
 as the software evolves.
 
 ### BibTex entry
